@@ -9,3 +9,4 @@ readthedocs-sphinx-search==0.1.2
 docutils==0.17.1
 sphinx-substitution-extensions==2022.2.16
 sphinxcontrib.drawio==0.0.17
+xvfbwrapper==0.2.9
