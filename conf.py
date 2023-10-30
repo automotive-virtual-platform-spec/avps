@@ -15,7 +15,7 @@ author = 'GENIVI, SOAFEE Members'
 
 extensions = [
         'sphinx_rtd_theme',
-        'sphinxcontrib.drawio'
+        #'sphinxcontrib.drawio'
 ]
 
 templates_path = ['_templates']
