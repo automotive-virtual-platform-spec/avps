@@ -6,8 +6,8 @@
 # -- Project information -----------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 
-project = 'Automotive Virtual Platform Specification'
-copyright = '2021-2023, GENIIVI, SOAFEE'
+project = 'Automotive Virtual Platform Specification v2.1'
+copyright = 'GENIVI Alliance 2021, SOAFEE 2023, CC-BY-SA 4.0 International'
 author = 'GENIVI, SOAFEE Members'
 
 # -- General configuration ---------------------------------------------------
@@ -21,7 +21,7 @@ extensions = [
 templates_path = ['_templates']
 exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store']
 
-html_logo = 'contents/images/soafee_logo.svg'
+html_logo = 'specification/contents/images/soafee_logo.svg'
 
 
 # -- Options for HTML output -------------------------------------------------

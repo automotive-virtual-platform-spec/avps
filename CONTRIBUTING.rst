@@ -38,7 +38,7 @@ repository.
 Development repository
 ======================
 
-The SOAFEE development repository for the Architecture Documents is hosted at https://gitlab.com/soafee/architecture.
+The SOAFEE development repository for the Automotive Virtual Platform Specification is hosted at `https://gitlab.com/soafee/hypervisor-wg/avps <https://gitlab.com/soafee/hypervisor-wg/avps>`_.
 Contributions are handled via pull requests and require an accpetance by the maintainers. Each contribution is highly
 welcome.
 
