@@ -388,7 +388,7 @@ purposes nowadays that means almost always within the Ethernet family
   transport that transparently exposes a similar network socket
   interface. Certain alternative networks will provide a channel with
   Ethernet-like
-| capabilities within them (APIXⓇ, MOSTⓇ 150, ...) but those are
+| capabilities within them (APIX.. unicode:: U+00AE, MOST.. unicode:: U+00AE 150, ...) but those are
   automotive-specific. These might be called out specifically where
   necessary, or just assumed to be exposed as standard Ethernet network
   interfaces to the rest of the system.
