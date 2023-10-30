@@ -114,14 +114,14 @@ Booting guest virtual machines
 Outside of the PC world, boot details have traditionally been very
 hardware/platform specific.
 
-The Embedded Base Boot Requirements (EBBR) specification from ARM® has
+The Embedded Base Boot Requirements (EBBR) specification from ARM.. unicode:: U+00AE has
 provided a reasonable outline for a boot protocol that can also be
 implemented on a virtual platform. The EBBR specification defines the
 use of UEFI APIs as the way to do this.
 
 A small subset of UEFI APIs is sufficient for this task and it is not
 too difficult to handle. Some systems running in VMs do not implement
-the EBBR protocol (e.g. ported legacy AUTOSAR Classic based systems and
+the EBBR protocol (e.g. ported legacy AUTOSAR.. unicode:: U+00AE Classic based systems and
 other RTOS guests). These are typically implemented using a compile-time
 definition of the hardware platform. It is therefore expected that some
 of the code needs to be adjusted when porting such systems to a virtual
@@ -141,7 +141,7 @@ runtime.
 This is beneficial when dealing with specialized, small footprint OS
 which commonly do not process platform specific information at boot-time
 or when using manual or fully automatized SW configuration frameworks as
-common for pre-compile configuration of AUTOSAR® SW stacks.
+common for pre-compile configuration of AUTOSAR.. unicode:: U+00AE SW stacks.
 
 2) Dynamic setup: The hypervisor decides where to place devices and
 communicates that to the guest operating system at guest boot-time. Once
