@@ -168,20 +168,20 @@ applicable for running guests.
 **AVPS Requirements:**
 
 
-   | {AVPS-v2.0-1}
-   | Virtual platforms that support a dynamic boot protocol MUST
-     implement (the mandatory parts of*) EBBR.
-
-   | {AVPS-v2.0-2}
-   | Since EBBR allows either ACPI or Device Tree implementation, this
-     can be chosen according to what fits best for the chosen hardware
-     architecture and situation.
-
-   | {AVPS-v2.0-3}
-   | For systems that do not support a dynamic boot protocol (see
-     discussion), the virtual hardware SHOULD still be described using a
-     device tree format, so that guest-VM and hypervisor implementers
-     can agree on the implementation using that formal description.
+.. list-table:: 
+  :widths: 20 80
+  
+  * - {AVPS-v2.0-1}
+    - Virtual platforms that support a dynamic boot protocol MUST implement (the mandatory parts of*) EBBR.
+  * - {AVPS-v2.0-2}
+    - Since EBBR allows either ACPI or Device Tree implementation, this
+      can be chosen according to what fits best for the chosen hardware
+      architecture and situation.
+  * - {AVPS-v2.0-3}
+    - For systems that do not support a dynamic boot protocol (see
+      discussion), the virtual hardware SHOULD still be described using a
+      device tree format, so that guest-VM and hypervisor implementers
+      can agree on the implementation using that formal description.
 
 Storage
 -------
@@ -351,17 +351,21 @@ performance) and build from there.
 
 **AVPS Requirements:**
 
-   {AVPS-v2.0-4} The platform MUST implement virtual block devices
-   according to chapters 5.2 in [VIRTIO].
-
-   {AVPS-v2.0-5} The platform MUST implement support for the
-   VIRTIO_BLK_F_FLUSH feature flag.
-
-   {AVPS-v2.0-6} The platform MUST implement support for the
-   VIRTIO_BLK_F_CONFIG_WCE feature flag.
-
-   {AVPS-v2.0-7} The platform MUST implement support for the
-   VIRTIO_BLK_F_DISCARD feature flag.
+.. list-table:: 
+  :widths: 20 80
+  
+  * - {AVPS-v2.0-4}
+    - The platform MUST implement virtual block devices
+      according to chapters 5.2 in [VIRTIO].
+  * - {AVPS-v2.0-5}
+    - The platform MUST implement support for the
+      VIRTIO_BLK_F_FLUSH feature flag.
+  * - {AVPS-v2.0-6}
+    - The platform MUST implement support for the
+      VIRTIO_BLK_F_CONFIG_WCE feature flag.
+  * - {AVPS-v2.0-7}
+    - The platform MUST implement support for the
+      VIRTIO_BLK_F_DISCARD feature flag.
 
 
 The platform MUST implement support for the VIRTIO_BLK_F_WRITE_ZEROS
@@ -435,24 +439,28 @@ platform solution.
 
 **AVPS Requirements**:
 
-   {AVPS-v2.0-8} If the platform implements virtual networking, it MUST
-   use the VIRTIO-net required interface between drivers and Hypervisor.
-
-   {AVPS-v2.0-9} The hypervisor/equivalent MUST provide the ability to
-   dedicate and expose any hardware network interface to one virtual
-   machine.
-
-   {AVPS-v2.0-10} Implementations of VIRTIO-net MUST support the
-   following feature flags:
-
-   {AVPS-v2.0-11} VIRTIO_NET_F_MTU
-
-   {AVPS-v2.0-12} VIRTIO_NET_F_MAC
-
-   {AVPS-v2.0-13} VIRTIO_NET_F_CTRL_MAC_ADDR
-
-   {AVPS-v2.0-14} The Hypervisor MAY implement a whitelist or other way
-   to limit the ability to change MAC address from the VM.
+.. list-table:: 
+  :widths: 20 80
+  
+  * - {AVPS-v2.0-8}
+    - If the platform implements virtual networking, it MUST
+      use the VIRTIO-net required interface between drivers and Hypervisor.
+  * - {AVPS-v2.0-9}
+    - The hypervisor/equivalent MUST provide the ability to
+      dedicate and expose any hardware network interface to one virtual
+      machine.
+  * - {AVPS-v2.0-10}
+    - Implementations of VIRTIO-net MUST support the
+      following feature flags:
+  * - {AVPS-v2.0-11}
+    - VIRTIO_NET_F_MTU
+  * - {AVPS-v2.0-12}
+    - VIRTIO_NET_F_MAC
+  * - {AVPS-v2.0-13}
+    - VIRTIO_NET_F_CTRL_MAC_ADDR
+  * - {AVPS-v2.0-14}
+    - The Hypervisor MAY implement a whitelist or other way
+      to limit the ability to change MAC address from the VM.
 
 VSock and inter-VM networking
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -486,13 +494,17 @@ VIRTIO-vsock however locks this down to one chosen method.
 **AVPS Requirements:**
 
 
-   | {AVPS-v2.0-15} The virtual platform MUST be able to configure
-     virtual inter-VM
-   | networking interfaces (either through VSOCK or providing other
-     virtual network interfaces that can be bridged)
-
-   {AVPS-v2.0-16} If the platform implements VSOCK, it MUST use the
-   VIRTIO-vsock required API between drivers and Hypervisor.
+.. list-table:: 
+  :widths: 20 80
+  
+  * - {AVPS-v2.0-15}
+    - The virtual platform MUST be able to configure
+      virtual inter-VM
+      networking interfaces (either through VSOCK or providing other
+      virtual network interfaces that can be bridged)
+  * - {AVPS-v2.0-16}
+    - If the platform implements VSOCK, it MUST use the
+      VIRTIO-vsock required API between drivers and Hypervisor.
 
 Wi-Fi
 ~~~~~
