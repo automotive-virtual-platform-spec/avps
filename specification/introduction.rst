@@ -13,11 +13,12 @@ The Hypervisor Project Group meetings are open to anyone and does not require me
 Automotive systems use software stacks with particular needs. Existing standards for virtualization sometimes need to be augmented, partly because their original design was not based on automotive or embedded systems. The industry needs a common initiative to define the basics of virtualization as it pertains to Automotive whereas much of the progress in virtualization has come from IT/server consolidation and a smaller part from the virtualization of workstation/desktop systems. Embedded systems are still at an early stage, but the use of virtualization is increasing, and is starting to appear also in the upstream project initiatives that this specification relies heavily upon, such as VIRTIO.
 
 A shared virtual platform definition in automotive creates many advantages:
- * It simplifies moving hypervisor guests between different hypervisor environments.
- * It can over time simplify reuse of existing legacy systems in new, virtualized, setups.
- * Device drivers for paravirtualization, for operating system kernels (e.g. Linux) do not need to be maintained uniquely for different hypervisors.
- * There is some potential for shared implementation across guest operating systems.
- * There is some potential for shared implementation across hypervisors with different license models.
+
+- It simplifies moving hypervisor guests between different hypervisor environments.
+- It can over time simplify reuse of existing legacy systems in new, virtualized, setups.
+- Device drivers for paravirtualization, for operating system kernels (e.g. Linux) do not need to be maintained uniquely for different hypervisors.
+- There is some potential for shared implementation across guest operating systems.
+- There is some potential for shared implementation across hypervisors with different license models.
 
 A specification can enable industry shared requirements and test suites, a common vocabulary and understanding to reduce the complexity of virtualization.
 
@@ -47,9 +48,9 @@ Some referenced external specifications are written by a specific hardware techn
 
 There are some areas that are challenging, or not feasible, to make hardware independent, such as:
 
- * Access to trusted/secure computing mode (method is hardware dependent).
- * Power management (standards are challenging to find).
- * Miscellaneous areas, where hardware-features that are designed explicitly to support virtualization are introduced as a unique selling point.
+- Access to trusted/secure computing mode (method is hardware dependent).
+- Power management (standards are challenging to find).
+- Miscellaneous areas, where hardware-features that are designed explicitly to support virtualization are introduced as a unique selling point.
 
 Also, in certain modes, such as access to trusted/secure computing mode for example, note that the software is compiled for a particular CPU architecture as described above. The CPU architecture includes specialized instructions, or values written to special CPU registers, that are used to enter the secure execution mode. Programs in virtual machines should be able to execute such CPU instructions and should not need to be modified to make use of the trusted execution environment when running on a virtual platform.
 
@@ -95,10 +96,11 @@ Draft specification state
 -------------------------
 
 Some areas of the platform are not ready for a firm definition of a standard virtual platform. The reasons could include:
- * There are sometimes proposals made upstream in VIRTIO, for example, that appear to fit the needs of a virtual platform but are not yet approved and are still under heavy discussion. The AVPS working group then considered it better to wait for these areas to stabilize.
- * The subject is complex and requires further study. Implementations of virtual hardware devices in this area might not even exist for this reason and we therefore defer to a pass-through solution. As an intermediary, the feature may be implemented with a simple hardware driver that exposes a bespoke interface to the VMs but does not make it available to multiple VMs as virtual-hardware and is neither subject for standardization.
- * It could be an area of significant innovation and hypervisor implementers therefore wish to be unencumbered by requirements at this time, to either allow for free investigation into new methods, or for differentiating their product.
- * The subject area might not have any of the above issues, but the working group has not had time and resources to cover it yet. *This is an open and collaborative process, so input is welcome from additional contributors*.
+
+- There are sometimes proposals made upstream in VIRTIO, for example, that appear to fit the needs of a virtual platform but are not yet approved and are still under heavy discussion. The AVPS working group then considered it better to wait for these areas to stabilize.
+- The subject is complex and requires further study. Implementations of virtual hardware devices in this area might not even exist for this reason and we therefore defer to a pass-through solution. As an intermediary, the feature may be implemented with a simple hardware driver that exposes a bespoke interface to the VMs but does not make it available to multiple VMs as virtual-hardware and is neither subject for standardization.
+- It could be an area of significant innovation and hypervisor implementers therefore wish to be unencumbered by requirements at this time, to either allow for free investigation into new methods, or for differentiating their product.
+- The subject area might not have any of the above issues, but the working group has not had time and resources to cover it yet. *This is an open and collaborative process, so input is welcome from additional contributors*.
 
 For situations described above, there are no requirements yet, but we have sometimes kept the discussion section
 to introduce the situation, and to prepare for further work. Whereas all parts are open for improvement in later versions, 
