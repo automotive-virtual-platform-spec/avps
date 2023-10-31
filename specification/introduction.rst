@@ -28,7 +28,11 @@ Hypervisors can fulfill this specification and claim to be compliant with its st
 Specification outline
 ---------------------
 
-The AVPS specification is intended to be immediately usable as a set of platform requirements, but also to start the conversation about further standardization and provide guidance for discussions between implementers and users of compatible virtualized systems that follow this specification. Each area is therefore split in a discussion section and a requirement section. The requirement section is the normative part. (See the chapter Chapter 2.2 for further guidance on adherence to the specification).
+The AVPS specification is intended to be immediately usable as a set of platform requirements, 
+but also to start the conversation about further standardization and provide guidance for discussions 
+between implementers and users of compatible virtualized systems that follow this specification. 
+Each area is therefore split in a discussion section and a requirement section. The requirement section is the normative part. 
+(See the section :numref:`Conformance` :ref:`Conformance` for further guidance on adherence to the specification).
 
 Each discussion section outlines various non-normative considerations in addition to the firm requirements. It also provides rationale for the requirements that have been written (or occasionally for why requirements were not written), and it often serves to summarize the state-of-the-art situation in each area.
 
