@@ -26,8 +26,11 @@ exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store', 'README.rst']
 
 # -- Latex/PDF contriguration ------------------------------------------------
 
+latex_show_urls = 'footnote'
+
 #ensure we can have colored text in PDF as well
 latex_elements = {
+    'papersize': r'a4paper',
     'passoptionstopackages': r'\PassOptionsToPackage{svgnames}{xcolor}',
     "preamble":
         r'\newcommand{\DUroleblack}[1]{{\color[HTML]{000000} #1}}'
