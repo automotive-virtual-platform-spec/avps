@@ -2,7 +2,8 @@
 Graphics
 --------
 
-Introduction:
+Introduction
+~~~~~~~~~~~~~~~~~~~~~
 
 The Graphics Processing Unit is one of the first and most commonly
 considered shared functionality when placing multiple VMs on a single
