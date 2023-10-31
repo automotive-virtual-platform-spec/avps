@@ -1,13 +1,9 @@
+.. _Contributing:
+
 Contributor guide
 *****************
 
-
-
-The SOAFEE project is open for external contributors and welcomes contributions
-licensed under the `MIT license <https://spdx.org/licenses/MIT.html>`_ and all
-accepted contributions must have the same license.
-
-Any documentation contributions are to be made under the `Creative Commons
+Any contributions are to be made under the `Creative Commons
 Attribution 4.0 International License <https://spdx.org/licenses/CC-BY-4.0.html>`_
 and all accepted contributions must have the same license.
 
