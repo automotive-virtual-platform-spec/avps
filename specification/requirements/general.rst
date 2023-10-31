@@ -4,9 +4,11 @@ General system
 Booting guest virtual machines
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. role:: red 
+
 **Discussion:**
 
-A boot protocol is an agreed way to boot an operating system kernel on
+A :red:`boot protocol` is an agreed way to boot an operating system kernel on
 hardware or virtual hardware. It provides information to OSes about
 the available hardware, usually by providing a device tree
 description. Certain hardware specifics are provided in an

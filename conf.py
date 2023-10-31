@@ -24,6 +24,16 @@ todo_include_todos = True
 templates_path = ['_templates']
 exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store', 'README.rst']
 
+# -- Latex/PDF contriguration ------------------------------------------------
+
+#ensure we can have colored text in PDF as well
+latex_elements = {
+    'passoptionstopackages': r'\PassOptionsToPackage{svgnames}{xcolor}',
+    'preamble': r'''
+\newcommand{\DUrolered}[1]{{\color{red} #1}}
+''',
+}
+
 
 # -- Options for HTML output -------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#options-for-html-output
