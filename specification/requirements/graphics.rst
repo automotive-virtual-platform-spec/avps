@@ -309,15 +309,18 @@ These are the basic considerations:
   
   * - {AVPS-v2.0-26} 
     - The virtual platform shall support separating graphics output from VMs into different outputs, including a guarantee that VMs cannot view or modify the other VM’s output (security/safety property):
-        * The requirement is only applicable if the hardware has support for multiple display outputs.
+  
+      * The requirement is only applicable if the hardware has support for multiple display outputs.
   * - {AVPS-v2.0-27}
     - If there is a single output, it shall still be possible to assign one out of several VMs to this display output, and the guarantee that other VMs cannot read or modify the output shall still apply.
   * - {AVPS-v2.0-28}
     - The virtual platform shall have the ability to compose graphics from several VMs into the final output:
-        * The requirement is only applicable if the SoC has the corresponding support for hardware composition.
+
+      * The requirement is only applicable if the SoC has the corresponding support for hardware composition.
   * - {AVPS-v2.0-29}
     - The Virtual Platform shall implement support for defining the policy for combining the graphics, including masking, considering the capabilities provided by the hardware.
-        * The capabilities of the image combination (simple masking / alpha blending / other) shall follow the hardware capabilities.
+  
+      * The capabilities of the image combination (simple masking / alpha blending / other) shall follow the hardware capabilities.
 
 Additional output and safe-rendering features
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
