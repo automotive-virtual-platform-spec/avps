@@ -1,3 +1,6 @@
+Automotive Virtual Platform Specification
+=========================================
+
 .. role:: black
 .. role:: gray 
 .. role:: silver 
