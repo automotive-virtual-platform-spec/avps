@@ -30,3 +30,5 @@ exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store', 'README.rst']
 html_theme = 'sphinx_rtd_theme'
 html_static_path = ['_static']
 html_logo = 'specification/contents/images/soafee_logo.svg'
+# Don't show the "Built with Sphinx" footer
+html_show_sphinx = False
