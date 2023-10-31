@@ -3,7 +3,6 @@ Requirements
 ============
 
 .. toctree::
-   :hidden:
 
    requirements/general.rst
    requirements/storage.rst
