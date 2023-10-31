@@ -61,7 +61,8 @@ unaligned, and some custom strides might be needed to match.
   
   * - {AVPS-v2.0-21}
     - The implementation MUST use the device configuration layout according to chapter 5.7.4 in [VIRTIO-GPU]. 
-        * The implementation MUST NOT touch the reserved structure field as it is used for the 3D mode.
+    
+      * The implementation MUST NOT touch the reserved structure field as it is used for the 3D mode.
 
 **Device Operation.**
 
@@ -70,8 +71,9 @@ unaligned, and some custom strides might be needed to match.
   
   * - {AVPS-v2.0-22} 
     - The implementation MUST support the device operation concept (thecommand set and the operation flow) according to chapter 5.7.6 in [VIRTIO-GPU].
-        * The implementation MUST support scatter-gather operations to fulfil the requirement in chapter 5.7.6.1 in [VIRTIO-GPU].
-        * The implementation MUST be capable to perform DMA operations to client's attached resources to fulfil the requirement in chapter 5.7.6.1 in [VIRTIO-GPU].
+
+      * The implementation MUST support scatter-gather operations to fulfil the requirement in chapter 5.7.6.1 in [VIRTIO-GPU].
+      * The implementation MUST be capable to perform DMA operations to client's attached resources to fulfil the requirement in chapter 5.7.6.1 in [VIRTIO-GPU].
 
 **VGA Compatibility.**
 
