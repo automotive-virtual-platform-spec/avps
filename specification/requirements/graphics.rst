@@ -115,9 +115,9 @@ Security:
 
 Safety:
  - if safety-relevant use-case included
-  
-    - Targets all HW blocks (GPU, Composition, CPU/GIC) oPriority of request handling
-    - Watchdog for progress and/or output results of graphics?
+
+   - Targets all HW blocks (GPU, Composition, CPU/GIC) oPriority of request handling
+   - Watchdog for progress and/or output results of graphics?
   
 Generic hardware virtualization requirements / issues:
  - Multiple queues to pass to clients
