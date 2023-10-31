@@ -14,14 +14,13 @@ growth of GPUs, especially for built-in virtualization support.
 GPU Device in 2D Mode
 ~~~~~~~~~~~~~~~~~~~~~
 
-| VIRTIO-GPU is appropriate and applicable for 2D graphics but using the
-  3D mode only is more common these days.
+VIRTIO-GPU is appropriate and applicable for 2D graphics but using the
+3D mode only is more common these days.
 
-| In the unaccelerated 2D mode there is no support for DMA transfers
-  from resources, just to
-| them. Resources are initially simple 2D resources, consisting of a
-  width, height and format along with an identifier. The guest must then
-  attach a backing store to the resources for DMA transfers to work.
+In the unaccelerated 2D mode there is no support for DMA transfers
+from resources, just to them. Resources are initially simple 2D resources, consisting of a
+width, height and format along with an identifier. The guest must then
+attach a backing store to the resources for DMA transfers to work.
 
 When attaching buffers use pixel format, size, and other metadata for
 registering the stride. With uncommon screen resolutions, this might be
@@ -136,7 +135,7 @@ There are 3 primary approaches to virtualization support:
 #. Mediated hardware access
 #. Direct hardware access (using HW support for virtualization) (typically ARM, Imagination, NVIDIA, and others). This is usually the most performant solution.
 
-**1. API layering (VIRTIO-GPU with VirGL)**
+:underline:`1. API layering (VIRTIO-GPU with VirGL)`
 
 Even using general APIs like VIRTIO, rendering operations will be
 executed on the host GPU and therefore requires a GPU with 3D support on the host machine.
@@ -167,7 +166,7 @@ Details of the VirGL approach:
 - Use generic drivers in client-VMs
 - Slower than hardware-provided virtualization but allows to have hardware-independent software components in the client guests.
 
-**2. Mediated hardware access**
+:underline:`2. Mediated hardware access`
 
 Mediated hardware access is as it sounds a strategy where there is some
 hardware support but the Hypervisor must take a fairly large
@@ -175,7 +174,7 @@ responsibility to implement the virtualization features. This has been
 seen on some platform, primarily Intel-based. It is a less popular
 design at this point so there are no further details here for now.
 
-**3. Hardware support for virtualization**
+:underline:`3. Hardware support for virtualization`
 
 Modern automotive SoCs have special features built in to support GPU
 virtualization, specifically to allow more than one system (VM) to
@@ -192,24 +191,21 @@ can only access the memory belonging to that VM.
 - Handling interrupts from GPU operations:
 - Multiple separate interrupts that can be assigned to specific VMs
 - Single interrupt line – hypervisor must direct to the correct VM
+- Hardware support for separate command queues/input/pipelines for GPU operations (to be used by separate VMs)
+- Assignment strategies for GPU calculation cores
 
-Hardware support for separate command queues/input/pipelines for GPU
-operations (to be used by separate VMs)
+  - Priority based:
+    This feature can interrupt the processing of a lower priority job if a
+    job appears in a higher priority queue. It provides a flexible model
+    that is easy to understand, but context switching between jobs may use
+    some resources.
 
-*Assignment strategies for GPU calculation cores:*
+  - Partition based:
+    This feature enables dedicating certain parts of the GPU calculation
+    cores to specific VMs, thus guaranteeing their availability for critical
+    tasks.
 
-| *Priority based*
-| This feature can interrupt the processing of a lower priority job if a
-  job appears in a higher priority queue. It provides a flexible model
-  that is easy to understand, but context switching between jobs may use
-  some resources.
-
-*Partition based*
-This feature enables dedicating certain parts of the GPU calculation
-cores to specific VMs, thus guaranteeing their availability for critical
-tasks.
-
-Generalized design of virtualization capable GPUs
+**Generalized design of virtualization capable GPUs**
 
 .. image:: graphics_images/figure-1.png
    :width: 6.40694in

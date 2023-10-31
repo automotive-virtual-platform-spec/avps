@@ -33,7 +33,7 @@ here reliable vs. normal write.
 Features that call for an extension of the VIRTIO Block device driver
 standard.
 
-*Meeting automotive persistence requirements*
+:underline:`Meeting automotive persistence requirements`
 
 A typical automotive ECU is often required to meet some unique
 requirements.
@@ -60,7 +60,7 @@ well). The key challenge with this approach is that there are well known
 limits to Flash memory technology being “worn out” after a certain
 number of write cycles.
 
-*Data integrity in case of sudden power loss*
+:underline:`Data integrity in case of sudden power loss`
 
 Data must not be “half-way” written or corrupted in any other sense.
 This could be handled by journaling that can recognize “half-way”

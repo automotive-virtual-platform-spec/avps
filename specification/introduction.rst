@@ -100,11 +100,11 @@ Some areas of the platform are not ready for a firm definition of a standard vir
  * It could be an area of significant innovation and hypervisor implementers therefore wish to be unencumbered by requirements at this time, to either allow for free investigation into new methods, or for differentiating their product.
  * The subject area might not have any of the above issues, but the working group has not had time and resources to cover it yet. *This is an open and collaborative process, so input is welcome from additional contributors*.
 
-For situations described above, there are no requirements yet, but we have sometimes kept the discussion section to introduce the situation, and to prepare for further work. Whereas all parts are open for improvement in later versions, some chapters will have the explicit marker
+For situations described above, there are no requirements yet, but we have sometimes kept the discussion section
+to introduce the situation, and to prepare for further work. Whereas all parts are open for improvement in later versions, 
+some chapters will have the explicit marker
 
-.. role:: red
-
-.. note:: Potential for future work exists here.
+.. todo:: Potential for future work exists here.
 
 We invite volunteers to provide input or write those chapters. Joining the working group discussions would be a welcome first step.
 
