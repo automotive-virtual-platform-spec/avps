@@ -50,7 +50,7 @@ latex_elements = {
         r'\newcommand{\DUroleblue}[1]{{\color[HTML]{0000FF} #1}}'
         r'\newcommand{\DUrolenavy}[1]{{\color[HTML]{000080} #1}}'
         r'\newcommand{\DUrolepurple}[1]{{\color[HTML]{800080} #1}}'
-        r'\newcommand{\DUroleunderline}[1]{{\underline #1}}'
+        r'\newcommand{\DUroleunderline}[1]{\underline{#1}}'
         ,
 }
 
