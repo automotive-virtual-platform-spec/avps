@@ -93,39 +93,40 @@ compared to a more abstract virtual graphics API.
 
 **Input requirements for GPU Virtualization**
 
-Since this is a particular challenging area we go through a list of
-system design considerations:
+Since this is a particular challenging area we go through a list of system design considerations:
+ - Security
+ - Safety
+ - Policy / QoS / Performance isolation / Resource reservation
+ - Power Management
+ - Boot flow
+ - Hypervisor implementation
+ - Portability (Upgrading of HW and SW) shall be easy/efficient. The base architecture shall be common enough such that components can be upgraded independently.
+ - Licensing of code involved
 
-- Security
-- Safety
-- Policy / QoS / Performance isolation / Resource reservation
-- Power Management
-- Boot flow
-- Hypervisor implementation
-- Portability (Upgrading of HW and SW) shall be easy/efficient. The base architecture shall be common enough such that components can be upgraded independently.
-- Licensing of code involved
-- Hardware blocks:
+Hardware blocks:
+ - (GP)GPU
+ - Framebuffer Composition
+ - IOMMU / GIC ITS (isolated device memory, isolated device MSI handling)
   
-  - (GP)GPU
-  - Framebuffer Composition
-  - IOMMU / GIC ITS (isolated device memory, isolated device MSI handling)
-  - Security
-  - Each queue-pair needs to have an IOMMU unit attached
-  - Partitioning vs. covert channels
-  - Memory bus separation
+Security:
+ - Each queue-pair needs to have an IOMMU unit attached
+ - Partitioning vs. covert channels
+ - Memory bus separation
+
+Safety:
+ - if safety-relevant use-case included
   
-  if safety-relevant use-case included
+    - Targets all HW blocks (GPU, Composition, CPU/GIC) oPriority of request handling
+    - Watchdog for progress and/or output results of graphics?
   
-  - Targets all HW blocks (GPU, Composition, CPU/GIC) oPriority of request handling
-  - Watchdog for progress and/or output results of graphics?
-  - Generic hardware virtualization requirements / issues
-  - Multiple queues to pass to clients
-  - At least one device interrupt pre client
-  - Partitioning of HW (e.g. for GPU, DSP, …)
-  - Policy / configuration of queue handling
-  - QoS / queue scheduling, covert channels vs. partitioning
-  - IOMMU per client
-  - Secure interrupts (MSI/ITS)
+Generic hardware virtualization requirements / issues:
+ - Multiple queues to pass to clients
+ - At least one device interrupt pre client
+ - Partitioning of HW (e.g. for GPU, DSP, …)
+ - Policy / configuration of queue handling
+ - QoS / queue scheduling, covert channels vs. partitioning
+ - IOMMU per client
+ - Secure interrupts (MSI/ITS)
 
 **Strategies**
 
