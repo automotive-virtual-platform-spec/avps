@@ -6,7 +6,7 @@
 Automotive Virtual Platform Specification v2.1 
 ##############################################
 
-.. footer:: © GENIVI Alliance 2021, SOAFEE 2023, CC-BY-SA 4.0 International        ###
+.. footer:: Copyright (c) GENIVI Alliance 2021, SOAFEE 2023, CC-BY-SA 4.0 International        ###
 
 .. toctree::
    :numbered:
@@ -15,4 +15,5 @@ Automotive Virtual Platform Specification v2.1
 
    specification/contents/1-introduction.rst
    specification/contents/2-requirements.rst
+   TODO.rst
    CONTRIBUTING.rst
