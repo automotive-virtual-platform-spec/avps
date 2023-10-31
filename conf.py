@@ -29,8 +29,11 @@ exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store', 'README.rst']
 latex_show_urls = 'footnote'
 
 #ensure we can have colored text in PDF as well
+# 'extraclassoptions': r'openany'  is used to open new chapter on any page, otherwise it starts on odd page numbers, resulting in many blank pages; assumes recto-verso print (alternating footers)
+# 'extraclassoptions': r'openany, oneside'  is used to open new chapter on any page; assume recto only printing (single footer)
 latex_elements = {
     'papersize': r'a4paper',
+    'extraclassoptions': r'openany',
     'passoptionstopackages': r'\PassOptionsToPackage{svgnames}{xcolor}',
     "preamble":
         r'\newcommand{\DUroleblack}[1]{{\color[HTML]{000000} #1}}'
