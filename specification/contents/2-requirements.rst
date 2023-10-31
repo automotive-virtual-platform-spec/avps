@@ -338,16 +338,14 @@ cause declining disk health and then exploit those behaviors, or
 consider generally the implication of VMs analyzing what other VMs are
 doing.
 
-NOTE:
-
-UFS devices provide LUN configuration (Logical Unit Number) also called
-as UFS provisioning support such that the devices can have more than one
-LUNs. A FUA to one LUN does not mean all caches will be flushed. eMMC
-does not provide such support. SCSI devices like HDD provide the support
-for multiple LUNs. Similarly, PCIe NVMe SSD can be configured to have
-more than one namespaces. One could map partitions onto LUNs/namespaces
-(some optimized for write-through and some for better average
-performance) and build from there.
+.. note:: UFS devices provide LUN configuration (Logical Unit Number) also called
+  as UFS provisioning support such that the devices can have more than one
+  LUNs. A FUA to one LUN does not mean all caches will be flushed. eMMC
+  does not provide such support. SCSI devices like HDD provide the support
+  for multiple LUNs. Similarly, PCIe NVMe SSD can be configured to have
+  more than one namespaces. One could map partitions onto LUNs/namespaces
+  (some optimized for write-through and some for better average
+  performance) and build from there.
 
 **AVPS Requirements:**
 
@@ -545,7 +543,7 @@ address from host to VM. Ref:
 
 **AVPS Requirements:**
 
-.. note:: This chapter sets no requirements currently since the capability of typical Wi-Fi hardware, the preferred system designs, and defining standards for a virtual platform interface needs more investigation.
+.. todo:: This chapter sets no requirements currently since the capability of typical Wi-Fi hardware, the preferred system designs, and defining standards for a virtual platform interface needs more investigation.
   
   Potential for future work exists here.
 
@@ -583,7 +581,7 @@ from the VM.
 
 **AVPS Requirements**:
 
-.. note:: To be added in a later version.
+.. todo:: To be added in a later version.
 
   Potential for future work exists here.
 
