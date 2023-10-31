@@ -295,7 +295,7 @@ These are the basic considerations:
   - Nested composition?
   - This would allow a guest to use a composition engine as well, e.g. video playing, overlay
 
-Basic design of framebuffer composition in virtualized systems:
+**Basic design of framebuffer composition in virtualized systems:**
 
 .. image:: graphics_images/figure-2.png
    :width: 6.925in
