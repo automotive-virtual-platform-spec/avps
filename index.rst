@@ -22,7 +22,9 @@ Automotive Virtual Platform Specification v2.1
 .. role:: navy
 .. role:: purple
 
-:green:`This document originates from Genivi which became` `COVESA <http://covesa.global>`_.
+.. role:: underline
+   
+:underline:`This document originates from Genivi which became` `COVESA <http://covesa.global>`_.
 It is released under the 
 `Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License`_.
 
