@@ -21,7 +21,7 @@ extensions = [
 todo_include_todos = True
 
 templates_path = ['_templates']
-exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store']
+exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store', 'README.rst']
 
 
 # -- Options for HTML output -------------------------------------------------
