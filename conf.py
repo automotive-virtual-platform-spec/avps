@@ -6,9 +6,10 @@
 # -- Project information -----------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 
-project = 'Automotive Virtual Platform Specification v2.1'
+project = 'Automotive Virtual Platform Specification'
 copyright = 'GENIVI Alliance 2021, SOAFEE 2023, CC-BY-SA 4.0 International'
 author = 'GENIVI, SOAFEE Members'
+version = '2.1'
 
 # -- General configuration ---------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#general-configuration
@@ -29,6 +30,6 @@ exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store', 'README.rst']
 
 html_theme = 'sphinx_rtd_theme'
 html_static_path = ['_static']
-html_logo = 'specification/contents/images/soafee_logo.svg'
+html_logo = 'specification/images/soafee_logo.svg'
 # Don't show the "Built with Sphinx" footer
 html_show_sphinx = False

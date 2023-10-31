@@ -15,7 +15,9 @@ with developer sign-off as described in the :ref:`Contributing`.
    :maxdepth: 3
    :caption: Contents:
 
-   specification/contents/1-introduction.rst
-   specification/contents/2-requirements.rst
+   specification/introduction.rst
+   specification/avp.rst
+   specification/requirements.rst
+   specification/references.rst
    TODO.rst
    CONTRIBUTING.rst
