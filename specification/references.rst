@@ -4,7 +4,8 @@ References
 
 .. list-table:: 
   :widths: 25 75
-  
+  :longtable:
+
   * - **[Linux-DeviceTree-Chosen]** 
     - How to pass explicit data from firmware to OS, e.g. kaslr-seed
       https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/Documentation/devicetree/bindings/chosen.txt?h=v5.12
@@ -55,5 +56,6 @@ References
       https://xen-troops.github.io/papers/optee-virt-rpmb.pdf
       https://lists.linaro.org/pipermail/tee-dev/2020-January/001413.html
   * - **[9PFS]**
-    - VirtFS--A virtualization aware File System pass-through.
-      https://www.researchgate.net/publication/228569314_VirtFS--A_virtualization_aware_File_System_pass-through
+    - VirtFS `A virtualization aware File System pass-through <https://www.researchgate.net/publication/228569314_VirtFS--A_virtualization_aware_File_System_pass-through>`_
+
+    
