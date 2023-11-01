@@ -1,0 +1,61 @@
+Media codecs
+------------
+
+**Discussion:**
+
+This chapter covers hardware support devices for encoding and decoding
+of compressed media formats (audio and video) and the potential of VMs
+to share these hardware capabilities.
+
+Typically there are two interface types defined for multimedia codecs. A
+stateful interface does not require the user to maintain additional
+information, like the amount of the encoded data to be processed at the
+next step and corresponding format dependent metadata, to perform buffer
+processing, it is done internally by the hardware and by the driver. A
+stateless interface in turn implies that on each processing step the
+user is expected to maintain the current state of operation and provide
+it to the device on a per frame basis to advance the processing
+pipeline.
+
+For example, for the decoder use case the stateless interface requires a
+lot of stream processing steps (like metadata parsing) to be done by the
+user in software. This means, in case the actual hardware is stateful,
+there would be not enough data to perform any real operation on the
+multimedia stream on the hypervisor side. On the other hand, if the
+paravirtualized multimedia device implements the stateful interface, it
+should not be a problem to handle the data and do any required parsing
+on the hypervisor side if the real hardware has either stateful or
+stateless interface.
+
+Therefore the virtual device interface should be stateful to be possible
+to implement on all hardware variants.
+
+The proposed [VIRTIO-video] standard is designed with the stateful
+interface in mind. It defines a command-response set to report and/or
+negotiate capabilities, stream formats, and various codec-specific
+settings.
+
+The [VIRTIO-video] specification draft defines encoder and decoder
+capabilities. The actual codec hardware performs the encoding/decoding
+operation. The virtual platform provides concurrent or arbitration
+between multiple guests. The HV can also enforce some resource
+constraints in order to better share the capabilities between VMs.
+
+**AVPS Requirements**:
+
+[VIRTIO-video] is designed to define a virtual interface to video
+encoding and decoding devices.
+
+Since the VIRTIO-video proposal isn’t ratified yet, no requirements are
+defined at this time but it is likely in a later release of the
+document.
+
+.. list-table:: 
+  :widths: 20 80
+  
+  * - [PENDING]
+    - If a system requires video codec sharing, it MUST be
+      implemented according to the VIRTIO-video requirements specified in [VIRTIO-X.X]
+
+.. todo::  Assign and finalize the existing requirement.
+  Potential for future work exists here.

@@ -42,3 +42,4 @@ Requirements
    requirements/cameras.rst
    requirements/codecs.rst
    requirements/security.rst
+   requirements/supplemental.rst
