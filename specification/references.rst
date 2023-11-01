@@ -4,7 +4,7 @@ References
 
 .. list-table:: 
   :widths: 25 75
-  :longtable:
+  :class: longtable
 
   * - **[Linux-DeviceTree-Chosen]** 
     - How to pass explicit data from firmware to OS, e.g. kaslr-seed
