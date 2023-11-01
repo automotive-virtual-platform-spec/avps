@@ -39,3 +39,4 @@ Requirements
    requirements/power_system.rst
    requirements/gpio.rst
    requirements/sensors.rst
+   requirements/cameras.rst
