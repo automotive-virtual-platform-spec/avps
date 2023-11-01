@@ -28,11 +28,12 @@ exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store', 'README.rst']
 
 latex_show_urls = 'footnote'
 
-#ensure we can have colored text in PDF as well
-# 'extraclassoptions': r'openany'  is used to open new chapter on any page, otherwise it starts on odd page numbers, resulting in many blank pages; assumes recto-verso print (alternating footers)
-# 'extraclassoptions': r'openany, oneside'  is used to open new chapter on any page; assume recto only printing (single footer)
+
 latex_elements = {
     'papersize': r'a4paper',
+    'sphinxsetup': r'TitleColor={named}{CornflowerBlue}',
+# 'extraclassoptions': r'openany'  is used to open new chapter on any page, otherwise it starts on odd page numbers, resulting in many blank pages; assumes recto-verso print (alternating footers)
+# 'extraclassoptions': r'openany, oneside'  is used to open new chapter on any page; assume recto only printing (single footer)
     'extraclassoptions': r'openany',
     'passoptionstopackages': r'\PassOptionsToPackage{svgnames}{xcolor}',
     "preamble":
@@ -58,6 +59,12 @@ latex_elements = {
         r'\newcommand{\DUrolepurple}[1]{{\color[HTML]{800080} #1}}'
         r'\newcommand{\DUroleunderline}[1]{\underline{#1}}'
         ,
+#seems buggy as it changes many elements color
+#        r'\newcommand{\ChTitleVar{\color{red}}}' 
+# chapters formatting
+# 'fncychap': r'\usepackage[Glenn]{fncychap}',
+# 'fncychap': r'\usepackage[Bjornstrup]{fncychap}',
+        'fncychap': r'',
 }
 
 
