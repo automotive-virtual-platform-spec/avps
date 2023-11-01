@@ -58,12 +58,15 @@ latex_elements = {
         \newcommand{\DUrolenavy}[1]{{\color[HTML]{000080} #1}}
         \newcommand{\DUrolepurple}[1]{{\color[HTML]{800080} #1}}
         \newcommand{\DUroleunderline}[1]{\underline{#1}}
-% If there is a patched Glenn style, this will change the color to Arm corporate blue
-        \definecolor{GlennTitle}{RGB}{0, 145, 189}
+        \definecolor{ArmCorporateBlue}{RGB}{0, 145, 189}
         '''
         ,
 # chapters formatting
-        'fncychap': r'\usepackage[Glenn]{fncychap}',
+        'fncychap': r'''
+        \usepackage[Glenn]{fncychap}
+        \renewcommand{\CTV}[1]{\color{ArmCorporateBlue}\Huge\bfseries}                                                                         
+        \renewcommand{\CNV}[1]{\color{ArmCorporateBlue}\Huge\bfseries} 
+        ''',
 #        'fncychap': r'\usepackage[Bjornstrup]{fncychap}',
 #        'fncychap': r'',
 }
