@@ -12,6 +12,9 @@ References
     - `How to pass explicit data from firmware to OS, e.g. kaslr-seed <https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/Documentation/devicetree/bindings/chosen.txt?h=v5.12>`_
   * - **[RFC 2119]** 
     - `RFC2119.txt <https://www.ietf.org/rfc/rfc2119.txt>`_
+  * - **[RPMB]**
+    -  `OPTEE description <https://xen-troops.github.io/papers/optee-virt-rpmb.pdf>`_
+       `Linaro information <https://lists.linaro.org/pipermail/tee-dev/2020-January/001413.html>`_
   * - **[SBSA]**
     - `Server Base System Architecture 7.0 <https://developer.arm.com/docs/den0029/latest>`_
   * - **[SCMI]**
@@ -22,6 +25,11 @@ References
     - `System Control and Management Interface, v3.0 <https://developer.arm.com/documentation/den0056/c/?lang=en>`_
   * - **[SCMI-IIO]**
     - `SCMI Linux kernel driver <https://lwn.net/Articles/844752/>`_
+
+.. list-table:: 
+  :widths: 25 75
+  :class: longtable
+
   * - **[VIRTIO]**
     - `OASIS Virtual I/O Device (VIRTIO) Version 1.1, Committee Specification 01, released 11 April 2019 <https://docs.oasis-open.org/VIRTIO/VIRTIO/v1.1/VIRTIO-v1.1.html>`_
   * - **[VIRTIO-CRYPTO]**
@@ -42,6 +50,3 @@ References
     - `non OASIS VIRTIO-VIRGL description <https://github.com/Keenuts/VIRTIO-GPU-documentation/blob/master/src/VIRTIO-GPU.md>`_
   * - **[VIRTIO-VULKAN]**
     -  `Freedesktop Vulkan description <https://gitlab.freedesktop.org/virgl/virglrenderer/-/milestones/2>`_
-  * - **[RPMB]**
-    -  `OPTEE description <https://xen-troops.github.io/papers/optee-virt-rpmb.pdf>`_
-       `Linaro information <https://lists.linaro.org/pipermail/tee-dev/2020-January/001413.html>`_
