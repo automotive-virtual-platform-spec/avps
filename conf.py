@@ -25,9 +25,8 @@ templates_path = ['_templates']
 exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store', 'README.rst']
 
 # -- Latex/PDF contriguration ------------------------------------------------
-
+latex_logo = 'specification/images/soafee_logo.png'
 latex_show_urls = 'footnote'
-
 
 latex_elements = {
     'papersize': r'a4paper',
