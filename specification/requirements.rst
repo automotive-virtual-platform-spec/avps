@@ -37,3 +37,4 @@ Requirements
    requirements/AutomotiveNetworks.rst
    requirements/watchdog.rst
    requirements/power_system.rst
+   requirements/gpio.rst
