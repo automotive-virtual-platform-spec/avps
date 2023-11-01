@@ -22,7 +22,7 @@ extensions = [
 todo_include_todos = True
 
 templates_path = ['_templates']
-exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store', 'README.rst']
+exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store', 'README.rst', '.*.rst']
 
 # -- Latex/PDF contriguration ------------------------------------------------
 latex_logo = 'specification/images/soafee_logo.png'

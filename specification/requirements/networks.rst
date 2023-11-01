@@ -12,25 +12,24 @@ Instead these are frequently used in the computing world, and for our
 purposes nowadays that means almost always within the Ethernet family
 (802.xx standards).
 
-| These are typically IP based networks, but some of them simulate this
-  level through other means (e.g. vsock, which does not use IP
-  addressing). The physical layer is normally some variation of the
-  Ethernet/Wi-Fi standard(s) (according to standards 802.*) or other
-  transport that transparently exposes a similar network socket
-  interface. Certain alternative networks will provide a channel with
-  Ethernet-like
-| capabilities within them (APIX.. unicode:: U+00AE, MOST.. unicode:: U+00AE 150, ...) but those are
-  automotive-specific. These might be called out specifically where
-  necessary, or just assumed to be exposed as standard Ethernet network
-  interfaces to the rest of the system.
+These are typically IP based networks, but some of them simulate this
+level through other means (e.g. vsock, which does not use IP
+addressing). The physical layer is normally some variation of the
+Ethernet/Wi-Fi standard(s) (according to standards 802.*) or other
+transport that transparently exposes a similar network socket
+interface. Certain alternative networks will provide a channel with
+Ethernet-like
+capabilities within them (APIX.. unicode:: U+00AE, MOST.. unicode:: U+00AE 150, ...) but those are
+automotive-specific. These might be called out specifically where
+necessary, or just assumed to be exposed as standard Ethernet network
+interfaces to the rest of the system.
 
 Some existing virtualization standards to consider are:
 
-   | • VIRTIO-net = Layer 2 (Ethernet / MAC addresses)
-   | • VIRTIO-vsock = Layer 4. Has its own socket type. Optimized by
-     stripping away the IP
-   | stack. Possibility to address VMs without using IP addresses.
-     Primary function is Host (HV) to VM communication.
+- VIRTIO-net = Layer 2 (Ethernet / MAC addresses)
+- VIRTIO-vsock = Layer 4. Has its own socket type. Optimized by stripping away the IP stack. 
+  Possibility to address VMs without using IP addresses. 
+  Primary function is Host (HV) to VM communication.
 
 Virtual network interfaces ought to be exposed to user space code in the
 guest OS as standard network interfaces. This minimizes custom code

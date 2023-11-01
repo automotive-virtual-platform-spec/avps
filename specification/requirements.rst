@@ -31,3 +31,7 @@ Requirements
    requirements/storage.rst
    requirements/networks.rst
    requirements/graphics.rst
+   requirements/audio.rst
+   requirements/IOMMU.rst
+   requirements/USB.rst
+   requirements/AutomotiveNetworks.rst
