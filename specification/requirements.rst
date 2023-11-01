@@ -38,3 +38,4 @@ Requirements
    requirements/watchdog.rst
    requirements/power_system.rst
    requirements/gpio.rst
+   requirements/sensors.rst
