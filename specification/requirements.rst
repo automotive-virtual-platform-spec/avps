@@ -40,3 +40,5 @@ Requirements
    requirements/gpio.rst
    requirements/sensors.rst
    requirements/cameras.rst
+   requirements/codecs.rst
+   requirements/security.rst
