@@ -64,8 +64,12 @@ latex_elements = {
 # chapters formatting
         'fncychap': r'''
         \usepackage[Glenn]{fncychap}
-        \renewcommand{\CTV}[1]{\color{ArmCorporateBlue}\Huge\bfseries}                                                                         
-        \renewcommand{\CNV}[1]{\color{ArmCorporateBlue}\Huge\bfseries} 
+        % change chapter numbering color
+        \renewcommand{\CTV}[1]{\color{ArmCorporateBlue}\Huge\bfseries}
+        % change chapter text color
+        \renewcommand{\CNV}[1]{\color{ArmCorporateBlue}\Huge\bfseries}
+        % ensure 'Contents' from table of contents do not have the surrounding square
+        \renewcommand{\DOTIS}[1]{\color{ArmCorporateBlue}\Huge\bfseries #1}
         ''',
 #        'fncychap': r'\usepackage[Bjornstrup]{fncychap}',
 #        'fncychap': r'',
