@@ -131,15 +131,15 @@ References:
 
 Some other 9pfs-related references include:
 
-| *(This is mostly to indicate the scattered nature of 9P specification.
-   Links are not provided since we cannot now evaluate the completeness,
-   or if these should be considered official specification or not).*
-
 - A set of man pages that seem to be the definition of P9.
 - QEMU instructions how to set up a VirtFS (P9).
 - Example/info how to natively mount a 9P network filesystem.
 - Source code for 9pfs FUSE driver
 - The VirtFS paper [9PFS]
+
+.. note:: This is mostly to indicate the scattered nature of 9P specification.
+  Links are not provided since we cannot now evaluate the completeness,
+  or if these should be considered official specification or not).*
 
 **AVPS Requirements**:
 
