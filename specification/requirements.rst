@@ -35,3 +35,5 @@ Requirements
    requirements/IOMMU.rst
    requirements/USB.rst
    requirements/AutomotiveNetworks.rst
+   requirements/watchdog.rst
+   requirements/power_system.rst
