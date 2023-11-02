@@ -1,6 +1,7 @@
 # Read the Docs configuration file for Sphinx projects
 # See https://docs.readthedocs.io/en/stable/config-file/v2.html for details
 
+# SPDX-License-Identifier: CC-BY-SA-4.0
 # Required
 version: 2
 
