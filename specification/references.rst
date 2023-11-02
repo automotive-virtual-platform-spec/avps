@@ -12,8 +12,10 @@ References
 
   * - **[9PFS]**
     - `9PFS - A virtualization aware File System pass-through <https://www.researchgate.net/publication/228569314_VirtFS--A_virtualization_aware_File_System_pass-through>`_
-  * - **[Linux-DeviceTree-Chosen]** 
-    - `How to pass explicit data from firmware to OS, e.g. kaslr-seed <https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/Documentation/devicetree/bindings/chosen.txt?h=v5.12>`_
+  * - **[DeviceTree-Chosen]** 
+    - `How to pass explicit data from firmware to OS, e.g. kaslr-seed <https://github.com/devicetree-org/dt-schema/blob/main/dtschema/schemas/chosen.yaml>`_
+  
+      | `Linux specifics <https://elixir.bootlin.com/linux/latest/source/Documentation/devicetree/usage-model.rst>`_
   * - **[RFC 2119]** 
     - `RFC2119.txt <https://www.ietf.org/rfc/rfc2119.txt>`_
   * - **[RPMB]**
@@ -23,18 +25,10 @@ References
     - `Server Base System Architecture 7.0 <https://developer.arm.com/docs/den0029/latest>`_
   * - **[SCMI]**
     - `System Control and Management Interface, v 2.0 or later if not otherwise specified <http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.den0056b/index.html>`_
-
-      .. note:: this link now offers v3.0
-
   * - **[SCMI3]**
     - `System Control and Management Interface, v3.0 <https://developer.arm.com/documentation/den0056/c/?lang=en>`_
   * - **[SCMI-IIO]**
     - `SCMI Linux kernel driver <https://lwn.net/Articles/844752/>`_
-
-.. list-table:: 
-  :widths: 25 75
-  :class: longtable
-
   * - **[VIRTIO]**
     - `OASIS Virtual I/O Device (VIRTIO) Version 1.1, Committee Specification 01, released 11 April 2019 <https://docs.oasis-open.org/VIRTIO/VIRTIO/v1.1/VIRTIO-v1.1.html>`_
   * - **[VIRTIO-CRYPTO]**
