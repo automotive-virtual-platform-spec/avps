@@ -87,8 +87,7 @@ it (Linux specifically):
     - The virtual platform MUST provide a high-quality
       random number seed immediately available during the boot process
       and described in the hardware device tree using the name kaslr-seed
-      (Ref: [Linux-DeviceTree-Chosen])
-      https://elixir.bootlin.com/linux/latest/source/Documentation/devicetree/bindings/chosen.txt
+      :ref:`[Linux-DeviceTree-Chosen]<references>`
 
 Trusted Execution Environments
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^

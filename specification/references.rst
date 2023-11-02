@@ -4,6 +4,8 @@
 References
 ==========
 
+.. _references:
+
 .. list-table:: 
   :widths: 25 75
   :class: longtable
@@ -23,6 +25,7 @@ References
     - `System Control and Management Interface, v 2.0 or later if not otherwise specified <http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.den0056b/index.html>`_
 
       .. note:: this link now offers v3.0
+
   * - **[SCMI3]**
     - `System Control and Management Interface, v3.0 <https://developer.arm.com/documentation/den0056/c/?lang=en>`_
   * - **[SCMI-IIO]**
