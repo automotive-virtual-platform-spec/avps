@@ -1,7 +1,8 @@
+.. include:: macros.rst
 .. _Contributing:
 
-Contributor guide
-*****************
+Contributor's guide
+*******************
 
 Any contributions are to be made under the `Creative Commons
 Attribution 4.0 International License <https://spdx.org/licenses/CC-BY-4.0.html>`_
