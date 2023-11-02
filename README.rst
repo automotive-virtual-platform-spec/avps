@@ -20,7 +20,16 @@ The `COVESA Hypervisor Project <https://wiki.covesa.global/display/MIG/Virtual+P
 
 This repository contains the Automotive Virtual Platform Specification versions starting v2.1 in `reStructuredText <https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html>`_ format.
 
-In order to view the documentation locally, please follow the `Installing Sphinx <https://www.sphinx-doc.org/en/master/usage/installation.html>`_ instructions.
+The documentation is accessible in HTML and PDF from `ReadTheDocs webwite <https://automotive-virtual-platform-specification.readthedocs.io/en/latest/>`_.
 
-Once installed, you can run `make html` to build the documentation locally.
+To build the documentation locally, please follow the `Installing Sphinx <https://www.sphinx-doc.org/en/master/usage/installation.html>`_ instructions.
+
+Once installed, you can run 
+.. code-block:: bash
+    #build  html
+    make html
+
+    #build PDF
+    make latexpdf
+
 

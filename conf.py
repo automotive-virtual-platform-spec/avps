@@ -25,7 +25,7 @@ numfig = True
 numfig_format = {'figure': 'Figure %s'}
 
 templates_path = ['_templates']
-exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store', 'README.rst', '.*.rst']
+exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store', '.*.rst']
 
 # -- Latex/PDF contriguration ------------------------------------------------
 latex_logo = 'specification/images/soafee_logo.png'
