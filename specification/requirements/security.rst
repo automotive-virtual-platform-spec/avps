@@ -73,9 +73,10 @@ programs:
   * - {AVPS-v2.0-41}
     - The entropy source SHOULD be implemented according to
       VIRTIO Entropy device, chapter 5.4 [VIRTIO]
+
       | To be specific, it is required that what h received from the
-      implementation of the VIRTIO entropy device SHOULD contain only
-      entropy.
+        implementation of the VIRTIO entropy device SHOULD contain only
+        entropy.
 
 To support memory layout randomization in operating systems that support
 it (Linux specifically):
