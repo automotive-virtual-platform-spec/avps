@@ -1,3 +1,4 @@
+.. include:: ../macros.rst
 ===========================
 Automotive Virtual Platform
 ===========================

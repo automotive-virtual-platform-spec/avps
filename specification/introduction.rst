@@ -1,3 +1,4 @@
+.. include:: ../macros.rst
 ============
 Introduction
 ============
@@ -44,7 +45,7 @@ This specification is intended to be hardware selection independent. We welcome 
 
 We should recognize, however, that all the software mentioned here (i.e. the hypervisor, and the virtual machine guests that execute kernels and applications) is machine code that is compiled for the real hardware’s specific CPU architecture. For anyone who is new to this technology it is worthwhile to point out that it is not an emulation/interpreter layer for individual instructions such as that used to execute CPU-independent “byte-code” in a Java virtual machine. While this understanding is often assumed in similar documents, we point this out because such byte-code interpreters are inconveniently also called “virtual machines”. This specification deals with hardware virtualization and hypervisors – i.e. execution environments whose virtual machine environments mimic the native hardware and can execute the same programs. The consequence is therefore that some differences in hardware CPU architectures and System- on-chip (SoC) capabilities must be carefully studied.
 
-Some referenced external specifications are written by a specific hardware technology provider, such as Arm®, and define interface standards for the software/hardware interface in systems based on that hardware architecture. We found that some such interface specifications could be more widely applicable – that is, they are not too strongly hardware architecture dependent. The AVPS may therefore reference parts of those specifications to define the interface to virtual hardware. The intention is that the chosen parts of those specifications, despite being published by a hardware technology provider, should be possible to implement on a virtual platform that executes on any hardware architecture.
+Some referenced external specifications are written by a specific hardware technology provider, such as Arm |(r)|, and define interface standards for the software/hardware interface in systems based on that hardware architecture. We found that some such interface specifications could be more widely applicable – that is, they are not too strongly hardware architecture dependent. The AVPS may therefore reference parts of those specifications to define the interface to virtual hardware. The intention is that the chosen parts of those specifications, despite being published by a hardware technology provider, should be possible to implement on a virtual platform that executes on any hardware architecture.
 
 There are some areas that are challenging, or not feasible, to make hardware independent, such as:
 

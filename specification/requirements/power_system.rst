@@ -1,3 +1,4 @@
+.. include:: ../../macros.rst
 Power and System Management
 ---------------------------
 

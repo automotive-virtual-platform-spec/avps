@@ -1,3 +1,4 @@
+.. include:: ../../macros.rst
 Automotive networks
 -------------------
 
@@ -65,7 +66,7 @@ FlexRay
 
 **Discussion:**
 
-FlexRay™ has not been studied in this working group.
+FlexRay |(tm)| has not been studied in this working group.
 
 Like many automotive networks, it seems likely that a system may
 separate the responsibility for this communication into either a

@@ -1,3 +1,4 @@
+.. include:: ../../macros.rst
 Cryptography and Security Features
 ----------------------------------
 
