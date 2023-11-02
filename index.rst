@@ -9,7 +9,7 @@ Automotive Virtual Platform Specification
    :includehidden:
    :caption: Contents
    
-   preamble.rst
+   README.rst
    specification/introduction.rst
    specification/avp.rst
    specification/requirements.rst
