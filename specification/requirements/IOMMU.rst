@@ -25,11 +25,11 @@ safety-conscious environments.
 Overall, an IOMMU provides the kind of protection and separation for
 devices required for reliability, functional safety and cyber-security.
 
-.. image:: iommu_images/Figure-1.png
-   :width: 2.50833in
-   :height: 2.50833in
+.. _iommu:
+.. figure:: iommu_images/Figure-1.png
+  :align: center
 
-Image from Wikimedia Commons, License: Public Domain
+  IOMMU block in a SoC [#]_.
 
 In practice this means that each DMA-capable device needs to be guarded
 by an IOMMU-unit that filters memory accesses done by this device. This
@@ -174,3 +174,7 @@ specification.
         required to ensure full separation and avoiding interference betwee VMs.
 
 .. todo:: A chapter on DSP / co-processors may have additional requirements related to IOMMU.
+
+.. rubric:: Footnotes
+
+.. [#] Image from Wikimedia Commons, License: Public Domain

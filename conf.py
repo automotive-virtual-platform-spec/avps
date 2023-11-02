@@ -21,6 +21,8 @@ extensions = [
 ]
 
 todo_include_todos = True
+numfig = True
+numfig_format = {'figure': 'Figure %s'}
 
 templates_path = ['_templates']
 exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store', 'README.rst', '.*.rst']

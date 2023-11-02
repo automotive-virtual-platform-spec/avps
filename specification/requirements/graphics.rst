@@ -217,11 +217,13 @@ can only access the memory belonging to that VM.
 
 **Generalized design of virtualization capable GPUs**
 
-.. image:: graphics_images/figure-1.png
-   :width: 6.40694in
-   :height: 3.9375in
+.. _generalized: 
+.. figure:: graphics_images/figure-1.png
+  :align: center
 
-The intention with the general model is to note the similarities among
+  virtualization capable GPUs
+
+The intention with the general model in is to note the similarities among
 multiple hardware implementations of virtualization, even if the details
 differ slightly:
 
@@ -307,9 +309,11 @@ These are the basic considerations:
 
 **Basic design of framebuffer composition in virtualized systems:**
 
-.. image:: graphics_images/figure-2.png
-   :width: 6.925in
-   :height: 3.5in
+.. _basic: 
+.. figure:: graphics_images/figure-2.png
+  :align: center
+
+  Basic framebuffer design
 
 **AVPS Requirements:**
 
