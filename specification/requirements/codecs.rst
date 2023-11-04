@@ -40,7 +40,7 @@ settings.
 The [VIRTIO-video] specification draft defines encoder and decoder
 capabilities. The actual codec hardware performs the encoding/decoding
 operation. The virtual platform provides concurrent or arbitration
-between multiple guests. The HV can also enforce some resource
+between multiple guests. The hypervisor can also enforce some resource
 constraints in order to better share the capabilities between VMs.
 
 **AVPS Requirements**:
@@ -48,7 +48,7 @@ constraints in order to better share the capabilities between VMs.
 [VIRTIO-video] is designed to define a virtual interface to video
 encoding and decoding devices.
 
-Since the VIRTIO-video proposal isn’t ratified yet, no requirements are
+Since the VIRTIO-video proposal is not ratified yet, no requirements are
 defined at this time but it is likely in a later release of the
 document.
 
