@@ -3,6 +3,8 @@
 Supplemental Virtual Device categories
 --------------------------------------
 
+.. todo:: The specification and this chapter talks a lot of VIRTIO devices but does say anything about the transport. We need to add a chapter on VIRTIO transport.
+
 Text Console
 ^^^^^^^^^^^^
 
