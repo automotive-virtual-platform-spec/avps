@@ -4,13 +4,17 @@
 Introduction
 ============
 
-This specification covers a collection of virtual device driver APIs and other requirements. The APIs constitute the defined interface between virtual machines and the virtualization layer, i.e. the hypervisor or virtualization "host system". Together, the APIs and related requirements define a virtual platform. This specification, the Automotive Virtual Platform Specification (AVPS) describes the virtual platform such that multiple implementations can be made, compatible with this specification.
+This specification covers a collection of virtual device driver APIs and other requirements. The APIs constitute the defined interface between virtual machines and the virtualization layer, i.e. the hypervisor or virtualization "host system". Together, the APIs and related requirements define a virtual platform. This specification, the Automotive Virtual Platform Specification (AVPS), describes the virtual platform such that multiple implementations can be made, compatible with this specification.
 
-A working group within the Hypervisor Project, led by the GENIVI Alliance, prepared this specification initially, and a good deal of information was provided by sources outside the automotive industry. GENIVI develops standard approaches for integrating operating systems and middleware in automotive systems and promotes a common vehicle data model and standard service catalog for use in-vehicle and in the vehicle cloud.
+Initially, a working group within the Hypervisor Project, within the GENIVI Alliance, prepared this specification, and a good deal of information was provided by sources outside the automotive industry.
+GENIVI, now COVESA, develops standard approaches for integrating operating systems and middleware in automotive systems and promotes a common vehicle data model and standard service catalog for use in-vehicle and in the vehicle cloud.
 
-As part of this, GENIVI focuses on interoperability technologies beyond user-interactive systems including similarities among all in-vehicle ECUs, and works to collaboratively solve the most current concerns among system implementers. The introduction of virtualization into automotive systems represents one such significant challenge that shows a lot of promise but its complexity and potential for lock-in into difficult solutions shall not be underestimated.
+With GENIVI refocusing, and renaming itself to COVESA, the hypervisor working group was dissolved and the AVPS release 2.0 was the last release by the initial hypervisor working group.
 
-The Hypervisor Project Group meetings are open to anyone and does not require membership of the alliance. The Group’s work is intended to support in-car systems (ECUs) in the whole automotive industry, which includes support for different operating systems that the industry wants to use, and to create a specification that can be a basis for immediate implementations, while also being open licensed for possible further refinement.
+Some time later, a group of hypervisor and virtualization enthusiasts formed a Hypervisor working group under the umbrella of SOAFEE. The group's focus is to work with SOAFEE members and others on defining and building virtualization into the open source reference stack developed by SOAFEE.
+Part of this is defining interoperability between different parts of the overall system architecture of an ECU in a software defined vehicle.  After a formal hand-over from COVESA, the AVPS found a new home in the Hypervisor working group of SOAFEE, contributing to the goal of defining interoperability across virtualization solutions.
+
+The specification remains open licensed and contributions to the specification are very welcome.
 
 Automotive systems use software stacks with particular needs. Existing standards for virtualization sometimes need to be augmented, partly because their original design was not based on automotive or embedded systems. The industry needs a common initiative to define the basics of virtualization as it pertains to Automotive whereas much of the progress in virtualization has come from IT/server consolidation and a smaller part from the virtualization of workstation/desktop systems. Embedded systems are still at an early stage, but the use of virtualization is increasing, and is starting to appear also in the upstream project initiatives that this specification relies heavily upon, such as VIRTIO.
 
@@ -114,4 +118,4 @@ We invite volunteers to provide input or write those chapters. Joining the worki
 
 .. rubric:: Footnotes
 
-.. [#] Arm is a registered trademark of Arm Limited (or its subsidiaries) in the US and/or elsewhere 
+.. [#] Arm is a registered trademark of Arm Limited (or its subsidiaries) in the US and/or elsewhere
