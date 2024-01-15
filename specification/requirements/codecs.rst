@@ -32,16 +32,31 @@ stateless interface.
 Therefore the virtual device interface should be stateful to be possible
 to implement on all hardware variants.
 
-The proposed [VIRTIO-video] standard is designed with the stateful
-interface in mind. It defines a command-response set to report and/or
-negotiate capabilities, stream formats, and various codec-specific
-settings.
+A number of different proposals have been made to support media codecs
+although no consensus has yet been reached for ratification. As the
+problem space could be quite wide it is conceivable a number of
+different approaches may be adopted depending on the exact
+requirements.
 
-The [VIRTIO-video] specification draft defines encoder and decoder
-capabilities. The actual codec hardware performs the encoding/decoding
-operation. The virtual platform provides concurrent or arbitration
-between multiple guests. The hypervisor can also enforce some resource
-constraints in order to better share the capabilities between VMs.
+The virtio-video proposal (see `v8
+<https://lists.oasis-open.org/archives/virtio-comment/202306/msg00549.html>`_)
+proposes a simple stateful interface device that maps fairly simply
+onto the hosts presentation of a `V4L2 device
+API <https://www.kernel.org/doc/html/v4.9/media/uapi/v4l/v4l2.html>`_.
+It defines a command-response set to report and/or negotiate
+capabilities, stream formats, and various codec-specific settings.
+
+The specification draft defines encoder and decoder capabilities. The
+actual codec hardware performs the encoding/decoding operation. The
+virtual platform provides concurrent or arbitration between multiple
+guests. The hypervisor can also enforce some resource constraints in
+order to better share the capabilities between VMs.
+
+The virtio-media proposal (see `virtio-media
+<https://github.com/Gnurou/virtio-media>`_) instead suggests a direct
+mapping of the V4L2 API to the VirtIO specification. It is not being
+proposed for formal specification although will likely be the solution
+adopted by ChromiumOS going forward.
 
 **AVPS Requirements**:
 
