@@ -44,6 +44,8 @@ References
     - `OASIS Virtio GPU chapter <https://docs.oasis-open.org/virtio/virtio/v1.3/csd01/virtio-v1.3-csd01.html#x1-3960007>`_
   * - **[VIRTIO-IOMMU]**
     - `OASIS Virtio IOMMU chapter <https://docs.oasis-open.org/virtio/virtio/v1.3/csd01/virtio-v1.3-csd01.html#x1-49600011>`_
+  * - **[VIRTIO-RPMB]**
+    - `OASIS Virtio RPMB chapter <https://docs.oasis-open.org/virtio/virtio/v1.3/csd01/virtio-v1.3-csd01.html#x1-51600012>`_
   * - **[VIRTIO-SCMI]**
     - `OASIS Virtio SCMI chapter <https://docs.oasis-open.org/virtio/virtio/v1.3/csd01/virtio-v1.3-csd01.html#x1-53100013>`_
   * - **[VIRTIO-SMR]**

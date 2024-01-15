@@ -156,11 +156,15 @@ the complexities of sharing.
 Some platforms offer virtualized RPMB support whereas some platforms
 instead use hardware passthrough to offer RPMB functionality to the TEE.
 
-A proposal for Virtual RPMB was recently proposed on VIRTIO mailing list
-and is planned to be included in VIRTIO version 1.2, but it is unclear
-to this working group whether the proposal addresses all the
-implementation complexity, or leaves the solution open as unknown
-implementation details.
+The specification for :ref:`VIRTIO-RPMB<references>` was included in
+VIRTIO version 1.2 and some example backends exits for it. However
+adoption has been slowed due to the need to implement a common Linux
+API for RPMB (where existing RPMB implementations are tied to the
+underlying storage device nodes).
+
+.. todo:: Assess if the current specification addresses all the
+          implementation complexity, or leaves the solution open as
+          unknown implementation details.
 
 **AVPS Requirements**:
 
@@ -170,7 +174,7 @@ implementation details.
   * - {AVPS-v2.0-44}
     - If the platform provides virtualized replay
       protection, the device MUST be implemented according to the RPMB
-      requirements specified in [VIRTIO-RPMB]
+      requirements specified in :ref:`VIRTIO-RPMB<references>`
 
 Crypto acceleration
 ^^^^^^^^^^^^^^^^^^^
