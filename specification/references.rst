@@ -46,6 +46,8 @@ References
     - `OASIS Virtio IOMMU chapter <https://docs.oasis-open.org/virtio/virtio/v1.3/csd01/virtio-v1.3-csd01.html#x1-49600011>`_
   * - **[VIRTIO-SCMI]**
     - `OASIS Virtio SCMI chapter <https://docs.oasis-open.org/virtio/virtio/v1.3/csd01/virtio-v1.3-csd01.html#x1-53100013>`_
+  * - **[VIRTIO-SMR]**
+    - `OASIS Virtio Shared Memory Regions <https://docs.oasis-open.org/virtio/virtio/v1.3/csd01/virtio-v1.3-csd01.html#x1-10200010>`_
   * - **[VIRTIO-SND]**
     - `OASIS Virtio Sound chapter <https://docs.oasis-open.org/virtio/virtio/v1.3/csd01/virtio-v1.3-csd01.html#x1-56700014>`_
   * - **[VIRTIO-VIRGL]**
