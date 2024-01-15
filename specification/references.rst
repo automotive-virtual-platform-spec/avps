@@ -29,6 +29,8 @@ References
     - `System Control and Management Interface, v3.0 <https://developer.arm.com/documentation/den0056/c/?lang=en>`_
   * - **[SCMI-IIO]**
     - `SCMI Linux kernel driver <https://lwn.net/Articles/844752/>`_
+  * - **[VHOST-DEVICE]**
+    - `Rust based vhost-user backends for VirtIO <https://github.com/rust-vmm/vhost-device/>`_
   * - **[VIRTIO]**
     - `OASIS Virtual I/O Device (VIRTIO) Version 1.3, Committee Specification 01, released 6 October 2023 <https://docs.oasis-open.org/VIRTIO/VIRTIO/v1.3/VIRTIO-v1.3.html>`_
   * - **[VIRTIO-CRYPTO]**
@@ -36,6 +38,8 @@ References
   * - **[VIRTIO-FS]**
     - `OASIS Virtio Filesystem chapter <https://docs.oasis-open.org/virtio/virtio/v1.3/csd01/virtio-v1.3-csd01.html#x1-49600011>`_
       `Virtio FS on GitLab <https://VIRTIO-fs.gitlab.io/>`_
+  * - **[VIRTIO-GPIO]**
+    - `OASIS Virtio GPIO chapter <https://docs.oasis-open.org/virtio/virtio/v1.3/csd01/virtio-v1.3-csd01.html#x1-66900018>`_
   * - **[VIRTIO-GPU]**
     - `OASIS Virtio GPU chapter <https://docs.oasis-open.org/virtio/virtio/v1.3/csd01/virtio-v1.3-csd01.html#x1-3960007>`_
   * - **[VIRTIO-IOMMU]**
