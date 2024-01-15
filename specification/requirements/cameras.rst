@@ -18,9 +18,12 @@ advanced calculation such as intelligent object/obstacle recognition,
 and stitching multiple cameras into “bird’s eye view”, etc.
 
 The existing [VIRTIO-video] specification draft defines only encoder and
-decoder capabilities. The camera capability has been proposed to be
-defined by an additional feature flag, but the community has not agreed
-on this.
+decoder capabilities. The alternative [VIRTIO-media] proposal exposes
+the Linux V4L2 API to guests which works well for webcam type
+applications. The camera problem space is broad and the community may
+not come up with a single solution which covers the broad range
+between simple webcam devices to the complex computationally enhanced
+sensors that appear on mobile devices.
 
 Different pieces of camera hardware may have different capabilities and
 limitations, such as how many settings can be set individually for each
