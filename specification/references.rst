@@ -30,21 +30,20 @@ References
   * - **[SCMI-IIO]**
     - `SCMI Linux kernel driver <https://lwn.net/Articles/844752/>`_
   * - **[VIRTIO]**
-    - `OASIS Virtual I/O Device (VIRTIO) Version 1.1, Committee Specification 01, released 11 April 2019 <https://docs.oasis-open.org/VIRTIO/VIRTIO/v1.1/VIRTIO-v1.1.html>`_
+    - `OASIS Virtual I/O Device (VIRTIO) Version 1.3, Committee Specification 01, released 6 October 2023 <https://docs.oasis-open.org/VIRTIO/VIRTIO/v1.3/VIRTIO-v1.3.html>`_
   * - **[VIRTIO-CRYPTO]**
-    - `OASIS Virtio Crypto chapter <https://docs.oasis-open.org/VIRTIO/VIRTIO/v1.1/cs01/VIRTIO-v1.1-cs01.html#x1-3500009>`_
+    - `OASIS Virtio Crypto chapter <https://docs.oasis-open.org/virtio/virtio/v1.3/csd01/virtio-v1.3-csd01.html#x1-4270009>`_
   * - **[VIRTIO-FS]**
-    - `Virtio FS on GitLab <https://VIRTIO-fs.gitlab.io/>`_
+    - `OASIS Virtio Filesystem chapter <https://docs.oasis-open.org/virtio/virtio/v1.3/csd01/virtio-v1.3-csd01.html#x1-49600011>`_
+      `Virtio FS on GitLab <https://VIRTIO-fs.gitlab.io/>`_
   * - **[VIRTIO-GPU]**
-    - Chapter 5.7 GPU-Device in VIRTIO 1.1
+    - `OASIS Virtio GPU chapter <https://docs.oasis-open.org/virtio/virtio/v1.3/csd01/virtio-v1.3-csd01.html#x1-3960007>`_
   * - **[VIRTIO-IOMMU]**
-    - `Chapter 5.13 (proposed in the following rendering of VIRTIO:) <http://jpbrucker.net/VIRTIO-iommu/spec/VIRTIO-v1.1+VIRTIO-iommu.pdf#1a8>`_
-      with the separate description `here <https://jpbrucker.net/VIRTIO-iommu/spec/VIRTIO-iommu-v0.13.pdf>`_
+    - `OASIS Virtio IOMMU chapter <https://docs.oasis-open.org/virtio/virtio/v1.3/csd01/virtio-v1.3-csd01.html#x1-49600011>`_
   * - **[VIRTIO-SCMI]**
-    - `OASIS VIRTIO-SCMI chapter (future VIRTIO release) <https://github.com/oasis-tcs/VIRTIO-spec/commit/80b54cfd10a3e3d40eef532e7741ec50e63618b8>`_
-      `In tex <https://github.com/oasis-tcs/VIRTIO-spec/blob/master/VIRTIO-scmi.tex>`_
+    - `OASIS Virtio SCMI chapter <https://docs.oasis-open.org/virtio/virtio/v1.3/csd01/virtio-v1.3-csd01.html#x1-53100013>`_
   * - **[VIRTIO-SND]**
-    - `OASIS Virtio-SND chapter, likely to be part of VIRTIO 1.2 - currently merged to the master branch <https://github.com/oasis-tcs/VIRTIO-spec/blob/master/VIRTIO-sound.tex>`_
+    - `OASIS Virtio Sound chapter <https://docs.oasis-open.org/virtio/virtio/v1.3/csd01/virtio-v1.3-csd01.html#x1-56700014>`_
   * - **[VIRTIO-VIRGL]**
     - `non OASIS VIRTIO-VIRGL description <https://github.com/Keenuts/VIRTIO-GPU-documentation/blob/master/src/VIRTIO-GPU.md>`_
   * - **[VIRTIO-VULKAN]**
