@@ -5,11 +5,11 @@ Audio
 
 **Discussion**:
 
-There is a pending proposal to the next VIRTIO specification for
-defining the audio interface. It includes how the Hypervisor can report
-audio capabilities to the guest, such as input/output
-(microphone/speaker) capabilities and what data formats are supported
-when sending audio streams.
+There has be support for audio in the VIRTIO specification since the
+1.2 release (see :ref:`VIRTIO-SND<references>`). It includes how the
+Hypervisor can report audio capabilities to the guest, such as
+input/output (microphone/speaker) capabilities and what data formats
+are supported when sending audio streams.
 
 Sampled data is expected to be in PCM format, but the details are
 defined such as resolution (number of bits), sampling rate (frame rate)
@@ -54,10 +54,12 @@ There are no events from the virtual hardware to the guest because it
 does not control anything. It is also not possible to be informed about
 buffer underrun, etc.
 
-A driver proof of concept exists in the OpenSynergy GitHub, and an
-example implementation in QEMU already. Previously QEMU played audio by
-hardware emulation of a sound card, whereas this new approach is using
-VIRTIO.
+A Linux driver for VirtIO sound has been available since v5.13. A back
+end implementation has existed in QEMU since release 8.2. You can also
+off-load the device emulation to a hypervisor agnostic separate
+process (see :ref:`VHOST-DEVICE<references>`) if required.
+Previously QEMU played audio by hardware emulation of a sound card,
+whereas this new approach is using VIRTIO.
 
 **Potential future requirements:**
 
