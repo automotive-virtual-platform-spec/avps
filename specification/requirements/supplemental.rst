@@ -67,7 +67,7 @@ systems.
 Host-to-VM filesystem sharing are also useful when sharing immutable
 file-systems with multiple guest VMs. For example when sharing a
 number of file-system layers for a container runtime there is an
-opportunity for the host system reduce duplication by sharing the same
+opportunity for the host system to reduce duplication by sharing the same
 RO page with multiple domains.
 
 The working group found little need for this host-to-vm disk sharing in

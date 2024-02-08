@@ -5,7 +5,7 @@ Audio
 
 **Discussion**:
 
-There has be support for audio in the VIRTIO specification since the
+There has been support for audio in the VIRTIO specification since the
 1.2 release (see :ref:`VIRTIO-SND<references>`). It includes how the
 Hypervisor can report audio capabilities to the guest, such as
 input/output (microphone/speaker) capabilities and what data formats
