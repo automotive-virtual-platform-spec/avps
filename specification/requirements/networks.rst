@@ -70,23 +70,23 @@ platform solution.
 .. list-table:: 
   :widths: 20 80
   
-  * - {AVPS-v2.0-8}
+  * - {AVPS-NET-1}
     - If the platform implements virtual networking, it MUST
       use the VIRTIO-net required interface between drivers and Hypervisor.
-  * - {AVPS-v2.0-9}
+  * - {AVPS-NET-2}
     - The hypervisor/equivalent MUST provide the ability to
       dedicate and expose any hardware network interface to one virtual
       machine.
-  * - {AVPS-v2.0-10}
+  * - {AVPS-NET-3}
     - Implementations of VIRTIO-net MUST support the
       following feature flags:
-  * - {AVPS-v2.0-11}
+  * - {AVPS-NET-4}
     - VIRTIO_NET_F_MTU
-  * - {AVPS-v2.0-12}
+  * - {AVPS-NET-5}
     - VIRTIO_NET_F_MAC
-  * - {AVPS-v2.0-13}
+  * - {AVPS-NET-6}
     - VIRTIO_NET_F_CTRL_MAC_ADDR
-  * - {AVPS-v2.0-14}
+  * - {AVPS-NET-7}
     - The Hypervisor MAY implement a whitelist or other way
       to limit the ability to change MAC address from the VM.
 
@@ -125,12 +125,12 @@ VIRTIO-vsock however locks this down to one chosen method.
 .. list-table:: 
   :widths: 20 80
   
-  * - {AVPS-v2.0-15}
+  * - {AVPS-NET-8}
     - The virtual platform MUST be able to configure
       virtual inter-VM
       networking interfaces (either through VSOCK or providing other
       virtual network interfaces that can be bridged)
-  * - {AVPS-v2.0-16}
+  * - {AVPS-NET-9}
     - If the platform implements VSOCK, it MUST use the
       VIRTIO-vsock required API between drivers and Hypervisor.
 

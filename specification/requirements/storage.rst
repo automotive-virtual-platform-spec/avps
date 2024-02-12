@@ -169,16 +169,16 @@ doing.
 .. list-table:: 
   :widths: 20 80
   
-  * - {AVPS-v2.0-4}
+  * - {AVPS-STOR-1}
     - The platform MUST implement virtual block devices
       according to chapters 5.2 in [VIRTIO].
-  * - {AVPS-v2.0-5}
+  * - {AVPS-STOR-2}
     - The platform MUST implement support for the
       VIRTIO_BLK_F_FLUSH feature flag.
-  * - {AVPS-v2.0-6}
+  * - {AVPS-STOR-3}
     - The platform MUST implement support for the
       VIRTIO_BLK_F_CONFIG_WCE feature flag.
-  * - {AVPS-v2.0-7}
+  * - {AVPS-STOR-4}
     - The platform MUST implement support for the
       VIRTIO_BLK_F_DISCARD feature flag.
 

@@ -60,7 +60,7 @@ and therefore SCMI 3.0 is required here for sensor data, instead of SCMI
 .. list-table:: 
   :widths: 20 80
   
-  * - {AVPS-v2.0-39}
+  * - {AVPS-SENS-1}
     - For sensors that need to be virtualized the SCMI
       protocol MUST be used to expose sensor data from a sensor subsystem
       to the virtual machines.

@@ -76,7 +76,7 @@ support.
 .. list-table:: 
   :widths: 20 80
   
-  * - {AVPS-v2.0-36}
+  * - {AVPS-POW-1}
     - AVPS requires that compatible hypervisors on the Arm
       architecture implement functionality using PSCI and SCMI (ref:
       [SCMI]) when such a feature is offered by the hypervisor.

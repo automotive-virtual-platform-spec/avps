@@ -67,10 +67,10 @@ programs:
 .. list-table:: 
   :widths: 20 80
   
-  * - {AVPS-v2.0-40}
+  * - {AVPS-SEC-1}
     - The Virtual Platform MUST offer at least one good
       entropy source accessible from the guest.
-  * - {AVPS-v2.0-41}
+  * - {AVPS-SEC-2}
     - The entropy source SHOULD be implemented according to
       VIRTIO Entropy device, chapter 5.4 [VIRTIO]
 
@@ -84,7 +84,7 @@ it (Linux specifically):
 .. list-table:: 
   :widths: 20 80
   
-  * - {AVPS-v2.0-42}
+  * - {AVPS-SEC-3}
     - The virtual platform MUST provide a high-quality
       random number seed immediately available during the boot process
       and described in the hardware device tree using the name kaslr-seed
@@ -120,7 +120,7 @@ to TEE’s memory, which is undesirable.
 .. list-table:: 
   :widths: 20 80
   
-  * - {AVPS-v2.0-43}
+  * - {AVPS-SEC-4}
     - Access to TrustZone and equivalent functions MUST work
       in the exact same way as for a native system using the standard
       access methods (SMC calls on ARM, equivalent on Intel).
@@ -171,7 +171,7 @@ underlying storage device nodes).
 .. list-table:: 
   :widths: 20 80
   
-  * - {AVPS-v2.0-44}
+  * - {AVPS-SEC-5}
     - If the platform provides virtualized replay
       protection, the device MUST be implemented according to the RPMB
       requirements specified in :ref:`VIRTIO-RPMB<references>`
@@ -202,7 +202,7 @@ must be considered in the complete system design.
    .. list-table:: 
     :widths: 20 80
   
-    * - {AVPS-v2.0-45}
+    * - {AVPS-SEC-6}
       - If the virtual platform implements crypto
         acceleration, then the virtual platform MAY implement VIRTIO-crypto
         as specified in chapter 5.9 in [VIRTIO]. (ref: [VIRTIO-CRYPTO])

@@ -156,14 +156,14 @@ specification.
 .. list-table:: 
   :widths: 20 80
   
-  * - {AVPS-v2.0-30}
+  * - {AVPS-IOMMU-1}
     - The virtualization system must protect the system from
       untrusted, malfunctioning or buggy devices or devices driven by
       untrusted VMs.
-  * - {AVPS-v2.0-31} 
+  * - {AVPS-IOMMU-2}
     - Support for a guest-programmable IOMMU is an optional
       feature with regards to this specification.
-  * - {AVPS-v2.0-32}
+  * - {AVPS-IOMMU-3}
     - If the virtual platform implements guest-control of IOMMU then:
    
       * It shall use [VIRTIO-IOMMU]

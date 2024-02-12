@@ -135,7 +135,7 @@ etc.) needs to be done.
 .. list-table:: 
   :widths: 20 80
   
-  * - {AVPS-v2.0-33}
+  * - {AVPS-USB-1}
     - The hypervisor MUST provide statically configurable
       pass-through access to each USB host controller.
 
@@ -144,7 +144,7 @@ etc.) needs to be done.
 .. list-table:: 
   :widths: 20 80
   
-  * - {AVPS-v2.0-34}
+  * - {AVPS-USB-2}
     - The hypervisor MAY optionally provide an API/protocol
       to request USB access from the virtual machine, during normal runtime.
 

@@ -76,13 +76,13 @@ applicable for running guests.
 .. list-table:: 
   :widths: 20 80
   
-  * - {AVPS-v2.0-1}
+  * - {AVPS-GEN-1}
     - Virtual platforms that support a dynamic boot protocol MUST implement (the mandatory parts of*) EBBR.
-  * - {AVPS-v2.0-2}
+  * - {AVPS-GEN-2}
     - Since EBBR allows either ACPI or Device Tree implementation, this
       can be chosen according to what fits best for the chosen hardware
       architecture and situation.
-  * - {AVPS-v2.0-3}
+  * - {AVPS-GEN-3}
     - For systems that do not support a dynamic boot protocol (see
       discussion), the virtual hardware SHOULD still be described using a
       device tree format, so that guest-VM and hypervisor implementers
