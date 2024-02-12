@@ -187,7 +187,7 @@ hardware support but the Hypervisor must take a fairly large
 responsibility to implement the virtualization features.
 
 The first approach is to use the kernel's `VFIO Mediated
-Device<https://docs.kernel.org/driver-api/vfio-mediated-device.html>`_
+Device <https://docs.kernel.org/driver-api/vfio-mediated-device.html>`_
 API to expose a portion of the host accessible hardware to the guest
 where the hardware does not have native supported for SR-IOV.
 
