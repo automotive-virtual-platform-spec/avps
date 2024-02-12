@@ -161,10 +161,14 @@ The API is however stable and could potentially be used by other OSes in
 a different implementation. It might be difficult to require this as a
 cross-platform standard for virtualization.
 
-The VIRTIO based solution should become more flexible and independent
-from third party libraries on the guest side as soon as Vulkan support
-within *virtio-gpu* is introduced. It will be achieved by the fact that
-Vulkan uses Standard Portable Intermediate Representation as an
+A recent solution called `virtio-gpu-rutabaga` provides a flexible
+virtual device that is able to stream multiple graphics protocols over
+it without having to define a new VirtIO device for each protocol.
+Through this both Vulkan and Wayland protocols can be supported.
+
+With a Vulkan based VIRTIO solution it become easier and more flexible
+to implement support on the guest side. This is achieved by the fact
+that Vulkan uses Standard Portable Intermediate Representation as an
 intermediate device-independent language and the language is already a
 part of the standard itself, so no additional translation between the
 guest and the host are required. It is still a work in progress
@@ -180,9 +184,19 @@ Details of the VirGL approach:
 
 Mediated hardware access is as it sounds a strategy where there is some
 hardware support but the Hypervisor must take a fairly large
-responsibility to implement the virtualization features. This has been
-seen on some platform, primarily Intel-based. It is a less popular
-design at this point so there are no further details here for now.
+responsibility to implement the virtualization features.
+
+The first approach is to use the kernel's `VFIO Mediated
+Device<https://docs.kernel.org/driver-api/vfio-mediated-device.html>`_
+API to expose a portion of the host accessible hardware to the guest
+where the hardware does not have native supported for SR-IOV.
+
+A more recent approach builds on :ref:`VIRTIO<references>` to expose a
+native context to the guest.
+
+Both these approaches require the guest kernel to have knowledge of
+the actual hardware being driven and have the appropriate driver
+support.
 
 :underline:`3. Hardware support for virtualization`
 
