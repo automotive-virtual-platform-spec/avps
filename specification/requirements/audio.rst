@@ -42,9 +42,9 @@ filled with data) (and opposite for input case). Pause means stop at the
 current location, do not reset internal state, so that unpause can
 continue playing at that location.
 
-There are no events from the virtual hardware to the guest because it
-does not control anything. It is also not possible to be informed about
-buffer underrun, etc.
+It is also possible to be informed about buffer xruns from the virtual sound
+device in the guest. The functionality is guarded by a separate virtio feature
+bit.
 
 A Linux driver for VirtIO sound has been available since v5.13. Audio controls
 support is targeting latest kernel releases as well (merged to "sound-next"). A
