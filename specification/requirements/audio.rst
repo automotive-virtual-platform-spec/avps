@@ -20,18 +20,10 @@ can open multiple audio streams towards the Hypervisor. A stream can
 include more than one channel (interleaved data, according to previous
 agreement of format).
 
-Noteworthy is that this virtual audio card definition does not support
-any controls (yet). For example, there is no volume control in the
-VIRTIO interface, so each guest basically does nothing with volume and
-mixing/priority is somehow implemented by Hypervisor layer (or companion
-VM, or external amplifier, or…) or software control (scaling) of volume
-would have to be done in the guest VM through user-space code doing
-this.
-
-It might be a good idea to define a Control API to set
-volume/mixing/other on the hypervisor side. In a typical ECU, the volume
-mixing/control might be implemented on a separate chip, so the actual
-solutions vary.
+The virtual audio card definition also supports controls. The controls can be
+used to set the volume level, mute/unmute the audio signal, switch different
+modes/states of the virtual sound device in Hypervisor. The control support is
+guarded by a separate virtio feature bit.
 
 Challenges include the real-time behavior, keeping low latency in the
 transfer, avoiding buffer underruns, etc. Determined reliability may
@@ -54,8 +46,9 @@ There are no events from the virtual hardware to the guest because it
 does not control anything. It is also not possible to be informed about
 buffer underrun, etc.
 
-A Linux driver for VirtIO sound has been available since v5.13. A back
-end implementation has existed in QEMU since release 8.2. You can also
+A Linux driver for VirtIO sound has been available since v5.13. Audio controls
+support is targeting latest kernel releases as well (merged to "sound-next"). A
+back end implementation has existed in QEMU since release 8.2. You can also
 off-load the device emulation to a hypervisor agnostic separate
 process (see :ref:`VHOST-DEVICE<references>`) if required.
 Previously QEMU played audio by hardware emulation of a sound card,
