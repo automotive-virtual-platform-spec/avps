@@ -42,12 +42,13 @@ filled with data) (and opposite for input case). Pause means stop at the
 current location, do not reset internal state, so that unpause can
 continue playing at that location.
 
-It is also possible to be informed about buffer xruns from the virtual sound
+It is also possible to be informed about buffer overruns from the virtual sound
 device in the guest. The functionality is guarded by a separate virtio feature
 bit.
 
-A Linux driver for VirtIO sound has been available since v5.13. Audio controls
-support is targeting latest kernel releases as well (merged to "sound-next"). A
+A Linux driver for VirtIO sound has been available since v5.13. As of early 2024 audio controls
+support is targeting latest kernel releases as well (it has been merged to "sound-next"
+branch of the Linux kernel in February 2024). A
 back end implementation has existed in QEMU since release 8.2. You can also
 off-load the device emulation to a hypervisor agnostic separate
 process (see :ref:`VHOST-DEVICE<references>`) if required.
