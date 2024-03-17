@@ -33,9 +33,9 @@ bit-banging.
 .. list-table:: 
   :widths: 20 80
   
-  * - {AVPS-v2.0-37}
+  * - {AVPS-GPIO-1}
     - The hypervisor/equivalent shall support configurable
       pass-through access to a VM for digital general-purpose I/O hardware
-  * - {AVPS-v2.0-38}
+  * - {AVPS-GPIO-2}
     - The platform MAY provide multiplexed access to host GPIO pins to the
       virtual platform via [VIRTIO] (ref: [VIRTIO-GPIO])

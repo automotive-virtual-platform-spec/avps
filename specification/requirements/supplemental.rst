@@ -24,10 +24,10 @@ shut off entirely in the configuration of a production system.
 .. list-table:: 
   :widths: 20 80
   
-  * - {AVPS-v2.0-46}
+  * - {AVPS-CON-1}
     - The virtual interface of the console MUST be
       implemented according to chapter 5.3 in [VIRTIO]
-  * - {AVPS-v2.0-47}
+  * - {AVPS-CON-2}
     - To not impede efficient development, text consoles
       shall further be integrated according to the operating systems'
       normal standards so that they can be connected to any normal
@@ -36,12 +36,12 @@ shut off entirely in the configuration of a production system.
 .. list-table:: 
   :widths: 20 80
   
-  * - {AVPS-v2.0-48}
+  * - {AVPS-CON-3}
     - For security reasons, text consoles MUST be possible
       to shut off entirely in the configuration of a production system.
       This configuration MUST NOT be modifiable from within any guest
       operating system.
-  * - {AVPS-v2.0-49}
+  * - {AVPS-CON-4}
     - It is also recommended that technical and/or process related
       countermeasures are introduced and documented during the
       development phase, to ensure there is no way to forget to disable
@@ -121,7 +121,7 @@ different dedicated protocol.
 .. list-table:: 
   :widths: 20 80
   
-  * - {AVPS-v2.0-50} 
+  * - {AVPS-FS-5}
     - If filesystem virtualization is implemented, then
       :ref:`VIRTIO-FS<references>` MUST be one of the supported
       choices.

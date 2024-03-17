@@ -35,7 +35,7 @@ unaligned, and some custom strides might be needed to match.
 .. list-table:: 
   :widths: 20 80
 
-  * - {AVPS-v2.0-17}
+  * - {AVPS-GFX-1}
     - The device ID MUST be set according to the requirement in chapter 5.7.1 in [VIRTIO-GPU].
 
 **Virtqueues.**
@@ -43,7 +43,7 @@ unaligned, and some custom strides might be needed to match.
 .. list-table:: 
   :widths: 20 80
   
-  * - {AVPS-v2.0-18}
+  * - {AVPS-GFX-2}
     - The virtqueues MUST be set up according to the requirement in chapter 5.7.2 in [VIRTIO-GPU].
 
 **Feature bits.**
@@ -51,9 +51,9 @@ unaligned, and some custom strides might be needed to match.
 .. list-table:: 
   :widths: 20 80
   
-  * - {AVPS-v2.0-19}
+  * - {AVPS-GFX-3}
     - The VIRTIO_GPU_F_VIRGL flag, described in chapter 5.7.3 in [VIRTIO-GPU], MUST NOT be set.
-  * - {AVPS-v2.0-20}
+  * - {AVPS-GFX-4}
     - The VIRTIO_GPU_F_EDID flag, described in chapter 5.7.3 in [VIRTIO-GPU], MUST be set and supported to allow the guest to use display size to calculate the DPI value.
 
 **Device configuration layout.**
@@ -61,7 +61,7 @@ unaligned, and some custom strides might be needed to match.
 .. list-table:: 
   :widths: 20 80
   
-  * - {AVPS-v2.0-21}
+  * - {AVPS-GFX-5}
     - The implementation MUST use the device configuration layout according to chapter 5.7.4 in [VIRTIO-GPU]. 
 
       * The implementation MUST NOT touch the reserved structure field as it is used for the 3D mode.
@@ -71,7 +71,7 @@ unaligned, and some custom strides might be needed to match.
 .. list-table:: 
   :widths: 20 80
   
-  * - {AVPS-v2.0-22} 
+  * - {AVPS-GFX-6}
     - The implementation MUST support the device operation concept (thecommand set and the operation flow) according to chapter 5.7.6 in [VIRTIO-GPU].
 
       * The implementation MUST support scatter-gather operations to fulfil the requirement in chapter 5.7.6.1 in [VIRTIO-GPU].
@@ -82,7 +82,7 @@ unaligned, and some custom strides might be needed to match.
 .. list-table:: 
   :widths: 20 80
   
-  * - {AVPS-v2.0-23}
+  * - {AVPS-GFX-7}
     - VGA compatibility, as described in chapter 5.7.7 in [VIRTIO-GPU], is optional.
 
 GPU Device in 3D Mode
@@ -290,9 +290,9 @@ virtualization support:
 .. list-table:: 
   :widths: 20 80
   
-  * - {AVPS-v2.0-24}
+  * - {AVPS-GFX-8}
     - VIRTIO-GPU is an optional feature.
-  * - {AVPS-v2.0-25}
+  * - {AVPS-GFX-9}
     - If the hardware supports graphics virtualization (according to the common model described above) then the VP shall implement it with APIs that
       promote future portability. In particular, the full driver stack shall aim for that graphical
       software can be written as  independently as possible. In effect, each VM can then behave as if 
@@ -334,17 +334,17 @@ These are the basic considerations:
 .. list-table:: 
   :widths: 20 80
   
-  * - {AVPS-v2.0-26} 
+  * - {AVPS-GFX-10}
     - The virtual platform shall support separating graphics output from VMs into different outputs, including a guarantee that VMs cannot view or modify the other VM’s output (security/safety property):
   
       * The requirement is only applicable if the hardware has support for multiple display outputs.
-  * - {AVPS-v2.0-27}
+  * - {AVPS-GFX-11}
     - If there is a single output, it shall still be possible to assign one out of several VMs to this display output, and the guarantee that other VMs cannot read or modify the output shall still apply.
-  * - {AVPS-v2.0-28}
+  * - {AVPS-GFX-12}
     - The virtual platform shall have the ability to compose graphics from several VMs into the final output:
 
       * The requirement is only applicable if the SoC has the corresponding support for hardware composition.
-  * - {AVPS-v2.0-29}
+  * - {AVPS-GFX-13}
     - The Virtual Platform shall implement support for defining the policy for combining the graphics, including masking, considering the capabilities provided by the hardware.
   
       * The capabilities of the image combination (simple masking / alpha blending / other) shall follow the hardware capabilities.

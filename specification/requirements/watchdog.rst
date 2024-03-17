@@ -47,7 +47,7 @@ regardless of the hardware architecture used in the system.
 .. list-table:: 
   :widths: 20 80
   
-  * - {AVPS-v2.0-35}
+  * - {AVPS-WDG-1}
     - The platform MUST implement a virtual hardware
       interface to the hardware watchdog, following the generic watchdog
       described in Server Base System Architecture 6.0 [SBSA]
