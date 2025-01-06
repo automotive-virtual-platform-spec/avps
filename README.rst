@@ -1,9 +1,9 @@
 .. SPDX-License-Identifier: CC-BY-SA-4.0
 .. include:: macros.rst
 
-======
-README
-======
+=======
+Preface
+=======
 
 This work is licensed under a
 `Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License <https://creativecommons.org/licenses/by-sa/4.0/legalcode.en>`_.
@@ -12,17 +12,25 @@ This work is licensed under a
 
 The resulting readable documentats in HTML and PDF are accessible from `ReadTheDocs webwite <https://automotive-virtual-platform-specification.readthedocs.io/en/latest/>`_.
 
-To build the documentation locally, please follow the `Installing Sphinx <https://www.sphinx-doc.org/en/master/usage/installation.html>`_ instructions.
+
+Document Build Instructions
+---------------------------
+
+This document is written in RST and uses Sphinx as a generation engine.
+
+Get it from `here <https://gitlab.com/soafee/hypervisor-wg/avps>`_.
+
+To build the documentation locally, install Sphinx through your package system or follow the `Installing Sphinx <https://www.sphinx-doc.org/en/master/usage/installation.html>`_ instructions.
 
 Once installed, you can run 
 
 .. code-block:: bash
-   :caption: Building the documents
+   :caption: Building document variants
   
-   #build  html
+   # build  html
    make html
   
-   #build PDF
+   # build PDF
    make latexpdf
 
 Contributions to this project are accepted under the same license
