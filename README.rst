@@ -8,7 +8,7 @@ README
 This work is licensed under a
 `Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License <https://creativecommons.org/licenses/by-sa/4.0/legalcode.en>`_.
 
-:underline:`This document originates from Genivi which became` `COVESA <http://covesa.global>`_.
+:underline:`This document originates from Genivi which became` `COVESA <https://covesa.global>`_.
 
 The resulting readable documentats in HTML and PDF are accessible from `ReadTheDocs webwite <https://automotive-virtual-platform-specification.readthedocs.io/en/latest/>`_.
 
