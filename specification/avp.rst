@@ -6,7 +6,8 @@ Automotive Virtual Platform
 
 The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT",
 "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY", and "OPTIONAL" in this
-document are to be interpreted as described in [RFC 2119].
+document are to be interpreted as described in
+[`RFC 2119 <https://datatracker.ietf.org/doc/html/rfc2119>`_].
 
 Architecture
 ------------
@@ -24,26 +25,26 @@ Conformance to specification
 
 **Optional features vs. optional requirements.**
 
-| The intention of a standard is to maximize compatibility. For that
-  reason, it is important to discuss how to interpret conformance
-  (compliance) to this specification. The specification might in its
-  current state be used either as guidance or as firm requirements,
-  depending on project agreements. In an actual
-| automotive end-product, there of course also remains the freedom to
-  agree on deviations among partners, so the intention of this chapter
-  is not to prescribe project agreements, but only to define what it
-  means to follow, or be compliant with this specification.
+The intention of a standard is to maximize compatibility. For that
+reason, it is important to discuss how to interpret conformance
+(compliance) to this specification. The specification might in its
+current state be used either as guidance or as firm requirements,
+depending on project agreements. In an actual
+automotive end-product, there of course also remains the freedom to
+agree on deviations among partners, so the intention of this chapter
+is not to prescribe project agreements, but only to define what it
+means to follow, or be compliant with this specification.
 
-| Several chapters essentially say: “if this feature is implemented…
-  then it shall be implemented as follows”. The inclusion of this
-  feature is optional, but adherence to the requirements is not. Note
-  first that this is the feature of the virtualization platform, not the
-  feature of an end-user product. Another way to understand this is that
-  if the mentioned feature exists (in a compliant implementation) then
-  it shall not be
-| implemented in an alternative or incompatible way (an exception should
-  only be made if this is explicitly offered in addition to the
-  specified way).
+Several chapters essentially say: “if this feature is implemented…
+then it shall be implemented as follows”. The inclusion of this
+feature is optional, but adherence to the requirements is not. Note
+first that this is the feature of the virtualization platform, not the
+feature of an end-user product. Another way to understand this is that
+if the mentioned feature exists (in a compliant implementation) then
+it shall not be
+implemented in an alternative or incompatible way (an exception should
+only be made if this is explicitly offered in addition to the
+specified way).
 
 The specification may also list some features as mandatory. End-user
 products are, as noted, free to include or omit any features, so the
@@ -66,7 +67,6 @@ doubt, the virtual platform shall follow the specification (provide the
 feature as specified) and perhaps provide alternatives in addition to it
 (see previous discussion Optional features vs. optional requirements).
 In some cases, there is no conflict
-
 because the optimized hardware support might be used “below the API”, in
 other words in the implementation of the virtual platform components
 while still fulfilling the specified API.
