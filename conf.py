@@ -8,7 +8,7 @@
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 
 project = 'Automotive Virtual Platform Specification'
-copyright = 'GENIVI Alliance 2021, SOAFEE 2023-2024, CC-BY-SA 4.0 International'
+copyright = 'GENIVI Alliance 2021, SOAFEE 2023-2025, CC-BY-SA 4.0 International'
 author = 'GENIVI, SOAFEE Members'
 version = '2.0.90'
 
