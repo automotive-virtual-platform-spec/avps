@@ -9,12 +9,12 @@ Booting guest virtual machines
 **Discussion:**
 
 A boot protocol is an agreed way to boot an operating system kernel on
-hardware or virtual hardware. It provides information to OSes about
+hardware or virtual hardware. It passes on information to operating systems (OS) about
 the available hardware, usually by providing a device tree
 description. Certain hardware specifics are provided in an
 abstract/independent way by the hypervisor (or, typically, by the
 initial boot loader on real hardware). These can be base services like
-real-time clock, wake-up reason, etc.
+real-time clock, wake-up reason, enabling cores, and so on.
 
 Outside of the PC world, boot details have traditionally been very
 hardware/platform specific.
@@ -61,7 +61,7 @@ In both cases the specification of platform layout benefits from
 deciding on a firm standard for how the Hypervisor describes a
 hardware/memory map to legacy system guests. The consensus seems to be
 that Device Tree is the most popular and appropriate way, and an
-independent specification is available at Device tree descriptions are
+independent specification is available as Device tree descriptions are
 also a human readable specification and can be directly incorporated
 into any kind of system architecture documentation.
 

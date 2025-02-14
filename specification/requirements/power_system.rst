@@ -23,24 +23,25 @@ secure and safe state, it must offer an arbitration service that is able
 to take decisions:
 
 - Deny or accept a guest requests depending on the status the system
-  in general and of other guests • Intercept power management events
+  in general and of other guests.
+- Intercept power management events
   (power failures, user interactions, etc.) and forward them to the
-  relevant guests safely and in the correct order
+  relevant guests safely and in the correct order.
 
 To facilitate portability of VMs between hardware platforms, the VMs
 shall use a platform-independent API as much as possible.
 
-On Arm systems, there exist standardized interface for platform and
+On Arm systems, there exist standardized interfaces for platform and
 power management topics:
 
-Offers interfaces for suspend/resume, enabling/disabling cores,
-secondary core boot, system reset and power-down as well as core
-affinity and status information.
+- They offer interfaces for suspend/resume, enabling/disabling cores,
+  secondary core boot, system reset and power-down as well as core
+  affinity and status information.
 
-offers a set of operating-system independent interfaces for system
-management, including power domain management, performance management of
-system components, clock management, sensor management and reset domain
-management.
+- They offer a set of operating-system independent interfaces for system
+  management, including power domain management, performance management of
+  system components, clock management, sensor management and reset domain
+  management.
 
 The interfaces are built in a way allowing a hypervisor to implement
 those interfaces for guests, and possibly arbitrating and managing
@@ -55,7 +56,7 @@ specification can only recommend using the standard mechanisms used on
 those architectures and implement appropriate support in the hypervisor
 environment to support guests.
 
-For Intel based systems, it is typical for the virtual platform to
+For x86-based systems, it is typical for the virtual platform to
 expose a virtual interface that follows ACPI.
 
 There are similar concepts in ACPI, PSCI and SCMI but creating a unified

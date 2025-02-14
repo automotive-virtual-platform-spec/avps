@@ -21,7 +21,7 @@ Ethernet/Wi-Fi standard(s) (according to standards 802.*) or other
 transport that transparently exposes a similar network socket
 interface. Certain alternative networks will provide a channel with
 Ethernet-like
-capabilities within them (APIX.. unicode:: U+00AE, MOST.. unicode:: U+00AE 150, ...) but those are
+capabilities within them (APIX, MOST, ...) but those are
 automotive-specific. These might be called out specifically where
 necessary, or just assumed to be exposed as standard Ethernet network
 interfaces to the rest of the system.
@@ -37,7 +37,7 @@ Virtual network interfaces ought to be exposed to user space code in the
 guest OS as standard network interfaces. This minimizes custom code
 appearing because the usage of virtualization is minimized.
 
-MTU may differ depending on the actual network being used. There is a
+MTU (Maximum Transmission Unit) may differ depending on the actual network being used. There is a
 feature flag that a network device can state its maximum (advised) MTU
 and the guest application code might make use of this to avoid segmented
 messages.
@@ -60,7 +60,6 @@ the operating system’s normal interface concept (i.e. they should show
 up as a network device) but the exact details of that may depend on the
 operating system run in the VM, if the virtual platform includes
 paravirtualization, which is very
-
 likely. This ought therefore not be written as a requirement in the
 kernel-to-hypervisor API, but it shall be considered when providing a
 platform solution.
@@ -70,22 +69,21 @@ platform solution.
 .. list-table:: 
   :widths: 20 80
   
-  * - {AVPS-NET-1}
+  * - {AVPS-NET-1#1}
     - If the platform implements virtual networking, it MUST
-      use the VIRTIO-net required interface between drivers and Hypervisor.
-  * - {AVPS-NET-2}
-    - The hypervisor/equivalent MUST provide the ability to
-      dedicate and expose any hardware network interface to one virtual
-      machine.
+      use the VIRTIO-net.
+  * - {AVPS-NET-2#2}
+    - The hypervisor MUST provide the ability to
+      dedicate and expose any physical network interface to a virtual
+      machine (pass-through).
   * - {AVPS-NET-3}
-    - Implementations of VIRTIO-net MUST support the
-      following feature flags:
-  * - {AVPS-NET-4}
-    - VIRTIO_NET_F_MTU
-  * - {AVPS-NET-5}
-    - VIRTIO_NET_F_MAC
-  * - {AVPS-NET-6}
-    - VIRTIO_NET_F_CTRL_MAC_ADDR
+    - REMOVED.
+  * - {AVPS-NET-4#1}
+    - Implementations of VIRTIO-net MUST support the VIRTIO_NET_F_MTU feature.
+  * - {AVPS-NET-5#1}
+    - Implementations of VIRTIO-net MUST support the VIRTIO_NET_F_MAC feature.
+  * - {AVPS-NET-6#1}
+    - Implementations of VIRTIO-net MUST support the VIRTIO_NET_F_CTRL_MAC_ADDR feature.
   * - {AVPS-NET-7}
     - The Hypervisor MAY implement a whitelist or other way
       to limit the ability to change MAC address from the VM.
@@ -94,6 +92,10 @@ VSock and inter-VM networking
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 **Discussion:**
+
+.. todo:: Improve this section, also introducing and describing inter-VM
+   network switching. VSock is often understood as a HV <-> VM communication
+   channel.
 
 VSock is a “virtual” (artificial) socket type in the sense that it does
 not implement all the layers of a full network stack that would be
@@ -140,7 +142,8 @@ Wi-Fi
 **Discussion:**
 
 Wi-Fi adds some additional characteristics not used in wired networks:
-SSID, passwords/authentication, signal strength, preferred frequency…
+Network IDs (SSID), password and authentication information, signal
+strengths, preferred frequencies, and so on.
 
 There are many potential systems designs possible and no single way
 forward for virtualizing Wi-Fi hardware. More discussion is needed to
@@ -151,18 +154,18 @@ hardware.
 
 Examples of system designs could include:
 
-Exposing Wi-Fi to only one VM and let that act as an explicit
-gateway/router for the other VMs.
+- Exposing Wi-Fi to only one VM and let that act as an explicit
+  gateway/router for the other VMs.
 
-Let the Wi-Fi interface be shared on the Ethernet level, similar to how
-other networks can be set up to be bridged in the HV. In this case some
-of the network setup such as connecting to an access point, handling of
-SSID and authentication would need to be done by the Hypervisor, or at
-least one part of the system (e.g. delegate this task to a specific VM).
+- Let the Wi-Fi interface be shared on the Ethernet level, similar to how
+  other networks can be set up to be bridged in the HV. In this case some
+  of the network setup such as connecting to an access point, handling of
+  SSID and authentication would need to be done by the Hypervisor, or at
+  least one part of the system (e.g. delegate this task to a specific VM).
 
-Virtualizing the Wi-Fi hardware, possibly using capabilities in some
-Wi-Fi hardware that allow connecting to multiple access points at the
-same time.
+- Virtualizing the Wi-Fi hardware, possibly using capabilities in some
+  Wi-Fi hardware that allow connecting to multiple access points at the
+  same time.
 
 To do true sharing it would be useful to have a Wi-Fi controller that
 can connect to more than one endpoint (Broadcom, Qualcomm, and others,
@@ -194,7 +197,6 @@ parts are implemented at a very low level, such as time-stamping packets
 being done in some parts of the Ethernet hardware itself to achieve the
 necessary precision. For those parts it might be reasonable to believe
 that nothing changes in the
-
 usage, compared to non-virtual platforms, or that little need to change
 in the Virtual Platform API definitions compared to standard networks.
 

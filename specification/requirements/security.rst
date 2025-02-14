@@ -50,7 +50,7 @@ does) the kernel also needs a good quality random value very early in
 the boot process, before any VIRTIO implementations can be running. The
 device tree describes the location to find this random value or
 specifies the value itself. The kernel uses this as a seed for
-pseudo-random calculations that decide the physical memory layout.
+pseudo-random calculations that decide on the virtual memory layout.
 
 Traditionally a requirement for a “true” random generator is required
 but there is a lot of debate of whether this truly improves the
@@ -102,28 +102,22 @@ not require significant modification of the software. Accessing the
 trusted execution environment should work in the exact same way as for a
 native system. This means it can be accessed using the standard access
 methods that are typically involved executing a privileged CPU
-instruction (e.g. SMC calls on ARM, equivalent on Intel). Another option
-used on some Intel systems is to run OPTEE instances, one per guest. The
+instruction (e.g. SMC calls on ARM, equivalent calls on other architectures). Another option
+used on some x86-based systems is to run OPTEE instances, one per guest. The
 rationale for this is that implementations that have been carefully
 crafted for security (e.g.
-
-
 Multimedia DRM) are unlikely to be rewritten only to support
 virtualization.
-
-While it is possible to run a TEE as a guest VM on ARM, GlobalPlatform
-discourages this, because in this case the hypervisor will have access
-to TEE’s memory, which is undesirable.
 
 **AVPS Requirements**:
 
 .. list-table:: 
   :widths: 20 80
   
-  * - {AVPS-SEC-4}
+  * - {AVPS-SEC-4#1}
     - Access to TrustZone and equivalent functions MUST work
       in the exact same way as for a native system using the standard
-      access methods (SMC calls on ARM, equivalent on Intel).
+      access methods (SMC calls on ARM, equivalent mechanisms on other architectures).
 
 Replay Protected Memory Block (RPMB)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^

@@ -5,7 +5,7 @@ Storage
 
 **Discussion:**
 
-When using hypervisor technology data on storage devices needs to adhere
+When using hypervisor technology, data on storage devices needs to adhere
 to high-level security and safety requirements, such as isolation and
 access restrictions. VIRTIO and its layer for block devices provides the
 infrastructure for sharing block devices and establishing isolation of
@@ -16,21 +16,25 @@ requirements regarding robustness and endurance measures often
 associated with the use of persistent data storage such as flash
 devices. In this context we can spot three relevant scenarios:
 
-Features transparent to the guest OS. For these features, the required
-functionality can be implemented close to the access point, e.g., inside
-the actual driver. As an example, think of a flash device where the
-flash translation layer (FTL) needs to be provided by software. This
-contrasts with, for example, MMC flash devices, SD cards and USB thumb
-drives where the FTL is transparent to the software.
+- Features transparent to the guest OS.
 
-Features established via driver extensions and workarounds at the level
-of the guest OS. These are features which can be differentiated at the
-level of (logical) block devices such that the guest OS uses different
-block devices and the driver running in the backend enforces a dedicated
-strategy for each (logical) block device.
+  For these features, the required functionality can be implemented close to
+  the access point, e.g., inside the actual driver. As an example, think of
+  a flash device where the flash translation layer (FTL) needs to be
+  provided by software. This contrasts with, for example, MMC flash devices,
+  SD cards and USB thumb drives where the FTL is transparent to the
+  software.
 
-E.g., guest OS and its application may require different write modes,
-here reliable vs. normal write.
+- Features established via driver extensions and workarounds at the level
+  of the guest OS.
+
+  These are features which can be differentiated at the level of (logical)
+  block devices such that the guest OS uses different block devices and the
+  driver running in the backend enforces a dedicated strategy for each
+  (logical) block device.
+
+E.g., guest OS and its application may require different write modes:
+reliable vs. normal write.
 
 Features that call for an extension of the VIRTIO Block device driver
 standard.
@@ -50,9 +54,7 @@ Typical automotive persistence requirements are:
 The ability to configure some specific data items (or storage
 areas/paths in file system) that are guaranteed to “immediately” get
 stored in persistent memory (i.e. within a reasonable and bounded time).
-Although
-
-the exact implementation might differ, it is typically considered as a
+Although the exact implementation might differ, it is typically considered as a
 i.e. "Write Through mode" from the perspective of the user space program
 in the guest, as opposed to a "Cached mode". In other words, data is
 written through caches to the final persistent storage. Fulfilling this
@@ -70,9 +72,9 @@ written data upon next boot and roll back the data to a previous stable
 state.
 
 The challenge is that rolling back may violate some requirement that
-trusts that data was “immediately stored” as described in 1). All in
-all, requirement 2) must be evaluated in combination with requirement
-1).
+trusts that data was “immediately stored” as described in the first
+requirement. All in all, the second requirement must be evaluated in
+combination with the first requirement.
 
 Hardware that loses power cannot execute code to write data from RAM
 caches to persistent memory. The implementation that balances “write
@@ -89,23 +91,23 @@ hardware beyond 10-15 years.
 
 As we can see, these requirements are interrelated and can be in
 conflict. They are only solved by enabling a limited use of
-write-through (1.), and simultaneously finding solutions for the other
+write-through, and simultaneously finding solutions for the other
 two.
 
-| The persistent storage software stack is already complex, from the
-  definition of APIs that can control different data categories (req 1
-  is only to be used for some data), storing data using a convenient
-  application programming interface, operating-system kernel
-  implementation of filesystems, and block-level storage drivers,
-  flash-memory controllers which in themselves (in hardware) have
-  several layers
-| implementing the actual storage. Flash memory controllers have a block
-  translation layer, which ensures that only valid and functioning flash
-  cells are being used and that automatically weeds out failing cells,
-  spreads the usage across cells (“wear levelling”), and implements
-  strategies for freeing up cells and reshuffling data into contiguous
-  blocks. When a virtualization layer is added, there can be another
-  level of complexity inserted.
+The persistent storage software stack is already complex, from the
+definition of APIs that can control different data categories (Requirement 1
+is only to be used for some data), storing data using a convenient
+application programming interface, operating-system kernel
+implementation of filesystems, and block-level storage drivers,
+flash-memory controllers which in themselves (in hardware) have
+several layers
+implementing the actual storage. Flash memory controllers have a block
+translation layer, which ensures that only valid and functioning flash
+cells are being used and that automatically weeds out failing cells,
+spreads the usage across cells (“wear levelling”), and implements
+strategies for freeing up cells and reshuffling data into contiguous
+blocks. When a virtualization layer is added, there can be another
+level of complexity inserted.
 
 Further design study is needed here, and many companies are forced to do
 this work on a particular solution on a single system. There is no
@@ -171,7 +173,7 @@ doing.
   
   * - {AVPS-STOR-1}
     - The platform MUST implement virtual block devices
-      according to chapters 5.2 in [VIRTIO].
+      according to Virtio Specification [VIRTIO].
   * - {AVPS-STOR-2}
     - The platform MUST implement support for the
       VIRTIO_BLK_F_FLUSH feature flag.
@@ -181,7 +183,5 @@ doing.
   * - {AVPS-STOR-4}
     - The platform MUST implement support for the
       VIRTIO_BLK_F_DISCARD feature flag.
-
-
-The platform MUST implement support for the VIRTIO_BLK_F_WRITE_ZEROS
-feature flag.
+  * - {AVPS-STOR-5}
+    - The platform MUST implement support for the VIRTIO_BLK_F_WRITE_ZEROS feature flag.

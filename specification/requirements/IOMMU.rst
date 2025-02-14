@@ -72,7 +72,7 @@ assigned to different VMs. If such devices are present in the platform
 and need to be used for hardware pass-through they can only be assigned
 to the same VM to avoid security issues.
 
-2-stage IOMMUs, or controlling IOMMU-contexts from the guest
+:underline:`2-stage IOMMUs, or controlling IOMMU-contexts from the guest`
 
 In a basic implementation, an IOMMU is transparent for the guest VM, as
 the IOMMU is solely controlled by the hypervisor and configured for all
@@ -109,22 +109,21 @@ emulation.
 
 Some uses of a 2-stage IOMMU are:
 
-The guest can limit the access of a device to an even smaller part of
-its own memory as part of making its software more resistant and
-detecting bugs in the guest system software.
+- The guest can limit the access of a device to an even smaller part of
+  its own memory as part of making its software more resistant and
+  detecting bugs in the guest system software.
 
-Provide devices contiguous memory that is built out of physically
-scattered memory pages of VM memory.
+- Provide devices contiguous memory that is built out of physically
+  scattered memory pages of VM memory.
 
-Access devices that are limited in address range, such as 32bit devices
-on 64bit hosts. With a 2-stage IOMMU the guest can selectively assign
-those memory pages to the 32bit device that shall be used and the guest
-can adapt this at runtime according to its buffer allocation strategy.
-This is generally useful but other
-
-options exist when the hypervisor can give the guest multiple areas of
-physical memory where one of those areas is within the reach of the
-device and the guest allocates buffer this device out of this area.
+- Access devices that are limited in address range, such as 32bit devices
+  on 64bit hosts. With a 2-stage IOMMU the guest can selectively assign
+  those memory pages to the 32bit device that shall be used and the guest
+  can adapt this at runtime according to its buffer allocation strategy.
+  This is generally useful but other
+  options exist when the hypervisor can give the guest multiple areas of
+  physical memory where one of those areas is within the reach of the
+  device and the guest allocates buffer this device out of this area.
 
 Left out of scope of this specification are use-cases where
 guest-programmable IOMMUs are used for other hybrid implementations. One

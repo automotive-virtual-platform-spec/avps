@@ -71,8 +71,8 @@ unaligned, and some custom strides might be needed to match.
 .. list-table:: 
   :widths: 20 80
   
-  * - {AVPS-GFX-6}
-    - The implementation MUST support the device operation concept (thecommand set and the operation flow) according to chapter 5.7.6 in [VIRTIO-GPU].
+  * - {AVPS-GFX-6#1}
+    - The implementation MUST support the device operation concept (the command set and the operation flow) according to chapter 5.7.6 in [VIRTIO-GPU].
 
       * The implementation MUST support scatter-gather operations to fulfil the requirement in chapter 5.7.6.1 in [VIRTIO-GPU].
       * The implementation MUST be capable to perform DMA operations to client's attached resources to fulfil the requirement in chapter 5.7.6.1 in [VIRTIO-GPU].
@@ -175,10 +175,11 @@ guest and the host are required. It is still a work in progress
 [VIRTIO-VULKAN].
 
 Details of the VirGL approach:
-- Run HW driver in a subsystem (i.e. VM)
-- Transport for API commands (e.g. OpenGL), e.g. virtio-gpu
-- Use generic drivers in client-VMs
-- Slower than hardware-provided virtualization but allows to have hardware-independent software components in the client guests.
+
+ - Run HW driver in a subsystem (i.e. VM)
+ - Transport for API commands (e.g. OpenGL), e.g. virtio-gpu
+ - Use generic drivers in client-VMs
+ - Slower than hardware-provided virtualization but allows to have hardware-independent software components in the client guests.
 
 :underline:`2. Mediated hardware access`
 
@@ -207,14 +208,17 @@ features shall guarantee that critical work tasks (in one VM) can use
 GPU capabilities unaffected by less critical tasks (other VMs).
 
 Typical hardware features for supporting virtualization include:
-- Tagging memory accesses with a number (VM ID or OS ID) that is used as
-part of the address when doing address translation in the MMU.
-Thus, it guarantees that a GPU operation belonging to a particular VM
-can only access the memory belonging to that VM.
+
+- Tagging memory accesses with an ID (VM ID or OS ID) that is used as
+  part of the address when doing address translation in the MMU.
+  Thus, it is guaranteed that a GPU operation belonging to a particular VM
+  can only access the memory belonging to that VM.
 
 - Handling interrupts from GPU operations:
-- Multiple separate interrupts that can be assigned to specific VMs
-- Single interrupt line – hypervisor must direct to the correct VM
+
+  - Multiple separate interrupts that can be assigned to specific VMs
+  - Single interrupt line – hypervisor must direct to the correct VM
+
 - Hardware support for separate command queues/input/pipelines for GPU operations (to be used by separate VMs)
 - Assignment strategies for GPU calculation cores
 

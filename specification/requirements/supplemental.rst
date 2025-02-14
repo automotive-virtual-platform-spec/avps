@@ -13,7 +13,7 @@ Text Console
 While they may be rarely an appropriate interface for the normal
 operation of the automotive system, text consoles are expected to be
 present for development purposes. The virtual interface of the console
-is adequately defined by [VIRTIO]
+is adequately defined by [VIRTIO].
 
 Text consoles are often connected to a shell capable of running
 commands. For security reasons, text consoles need to be possible to
@@ -32,10 +32,6 @@ shut off entirely in the configuration of a production system.
       shall further be integrated according to the operating systems'
       normal standards so that they can be connected to any normal
       development flow.
-
-.. list-table:: 
-  :widths: 20 80
-  
   * - {AVPS-CON-3}
     - For security reasons, text consoles MUST be possible
       to shut off entirely in the configuration of a production system.
@@ -52,9 +48,9 @@ Filesystem virtualization
 
 **Discussion**:
 
-This chapter discusses two different features, one being host-to-vm
+This chapter discusses two different features, one being host-to-VM
 filesystem sharing and the other being VM-to-VM sharing, which might be
-facilitated by Hypervisor functionality.
+facilitated by hypervisor functionality.
 
 The function of providing disk access in the form of a "shared folder"
 or full disk pass-through is a function that seems more used for
@@ -63,8 +59,7 @@ is for. In desktop virtualization, for example the user wants to run
 Microsoft Windows in combination with a MacOS host, or to run Linux in
 a virtual machine on a Windows-based corporate workstation, or to try
 out custom Linux systems in KVM/QEMU on a Linux host, for development
-of new (e.g. embedded)
-systems.
+of new (e.g. embedded) systems.
 
 Host-to-VM filesystem sharing are also useful when sharing immutable
 file-systems with multiple guest VMs. For example when sharing a

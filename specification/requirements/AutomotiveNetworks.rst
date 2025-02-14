@@ -13,8 +13,7 @@ CAN
 
 The AVPS working group has found and discussed some work related to
 virtualizing CAN. A proposal exists named VIRTIO-can, but this is not in
-the VIRTIO standard:and other research has been published as papers. For
-further insight, refer to the GENIVI Hypervisor Project group home page.
+the VIRTIO standard, and other research has been published as papers.
 
 Like many automotive networks, it seems likely that a system may
 separate the responsibility for this communication into either a
