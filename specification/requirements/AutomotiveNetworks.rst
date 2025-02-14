@@ -12,8 +12,8 @@ CAN
 **Discussion:**
 
 The AVPS working group has found and discussed some work related to
-virtualizing CAN. A proposal exists named VIRTIO-can, but this is not in
-the VIRTIO standard, and other research has been published as papers.
+virtualizing CAN. Virtio-CAN will be included in the virtio-1.4
+specification (see `git commit <https://github.com/oasis-tcs/virtio-spec/commit/07bb9f7f642df2ea9ef93ac3e834077038020a1d>`_ of the specification).
 
 Like many automotive networks, it seems likely that a system may
 separate the responsibility for this communication into either a
