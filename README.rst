@@ -12,6 +12,12 @@ This work is licensed under a
 
 The resulting readable documentats in HTML and PDF are accessible from `ReadTheDocs webwite <https://automotive-virtual-platform-specification.readthedocs.io/en/latest/>`_.
 
+Editor in Chief
+---------------
+
+Adam Lackorzynski <adam.lackorzynski at soafee.io> is currently serving as
+Editor in Chief. Feel free to contact via e-mail or through the
+`repository facilities <https://gitlab.com/soafee/hypervisor-wg/avps/-/issues>`_.
 
 Document Build Instructions
 ---------------------------
