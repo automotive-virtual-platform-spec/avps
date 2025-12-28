@@ -30,19 +30,18 @@ accepted.
 Releases
 ========
 
-Official SOAFEE releases are published through the official SOAFEE GitLab
+Official releases are published through the official AVPS GitHub
 repository.
 
 Development repository
 ======================
 
-The SOAFEE development repository for the Automotive Virtual Platform Specification is hosted at `https://gitlab.com/soafee/hypervisor-wg/avps <https://gitlab.com/soafee/hypervisor-wg/avps>`_.
+The SOAFEE development repository for the Automotive Virtual Platform Specification is hosted at `https://github.com/automotive-virtual-platform-spec/avps <https://github.com/automotive-virtual-platform-spec/avps>`_.
 Contributions are handled via pull requests and require an accpetance by the maintainers. Each contribution is highly
 welcome.
 
 Communications
 ==============
 
-We encourage developers who are interested in SOAFEE to communicate through the
-gitlab instance provided, or other community agreed mechanisms.  Details of
-community resources available can be found at https://soafee.io/community/join
+We encourage developers who are interested in AVPS to communicate through the
+Github project provided.

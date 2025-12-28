@@ -17,14 +17,14 @@ Editor in Chief
 
 Adam Lackorzynski <adam.lackorzynski at soafee.io> is currently serving as
 Editor in Chief. Feel free to contact via e-mail or through the
-`repository facilities <https://gitlab.com/soafee/hypervisor-wg/avps/-/issues>`_.
+`repository facilities <https://github.com/automotive-virtual-platform-spec/avps>`_.
 
 Document Build Instructions
 ---------------------------
 
 This document is written in RST and uses Sphinx as a generation engine.
 
-Get it from `here <https://gitlab.com/soafee/hypervisor-wg/avps>`_.
+Get it from `here <https://github.com/automotive-virtual-platform-spec/avps>`_.
 
 To build the documentation locally, install Sphinx through your package system or follow the `Installing Sphinx <https://www.sphinx-doc.org/en/master/usage/installation.html>`_ instructions.
 
